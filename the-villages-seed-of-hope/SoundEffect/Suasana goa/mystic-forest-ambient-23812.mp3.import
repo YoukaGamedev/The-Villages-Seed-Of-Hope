@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://c8gyua0lohwqd"
+path="res://.godot/imported/mystic-forest-ambient-23812.mp3-68ebb67cd2a1efe7bd1434976b95371b.mp3str"
+
+[deps]
+
+source_file="res://SoundEffect/Suasana goa/mystic-forest-ambient-23812.mp3"
+dest_files=["res://.godot/imported/mystic-forest-ambient-23812.mp3-68ebb67cd2a1efe7bd1434976b95371b.mp3str"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://vp6pv8pwwnpj"
+path="res://.godot/imported/running-sounds-6003.mp3-a2eadfa033c193d0c1c6d8264f2cb10f.mp3str"
+
+[deps]
+
+source_file="res://SoundEffect/Asset SoundEffect/game seed/running-sounds-6003.mp3"
+dest_files=["res://.godot/imported/running-sounds-6003.mp3-a2eadfa033c193d0c1c6d8264f2cb10f.mp3str"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

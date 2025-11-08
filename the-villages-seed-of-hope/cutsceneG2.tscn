@@ -1,0 +1,82 @@
+[gd_scene load_steps=7 format=3 uid="uid://d4l3k744bh815"]
+
+[ext_resource type="Script" path="res://cutsceneG2.gd" id="1_hgfkt"]
+[ext_resource type="Texture2D" uid="uid://cfx016j8cbqrk" path="res://IMG-20240915-WA0007.jpg" id="2_wy6kl"]
+[ext_resource type="AudioStream" uid="uid://wuwbbr418nk3" path="res://SoundEffect/zenaG.mp3" id="3_0tyk5"]
+
+[sub_resource type="Animation" id="Animation_jc4v7"]
+length = 0.001
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("ColorRect:color")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Color(0, 0, 0, 1)]
+}
+
+[sub_resource type="Animation" id="Animation_ei357"]
+resource_name = "slide1"
+length = 6.2
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("ColorRect:color")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 0.8, 5.3, 6.1),
+"transitions": PackedFloat32Array(1, 1, 1, 1),
+"update": 0,
+"values": [Color(0, 0, 0, 1), Color(0, 0, 0, 0), Color(0, 0, 0, 0), Color(0, 0, 0, 1)]
+}
+tracks/1/type = "audio"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("AudioStreamPlayer")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"clips": [{
+"end_offset": 13.8326,
+"start_offset": 5.45034,
+"stream": ExtResource("3_0tyk5")
+}],
+"times": PackedFloat32Array(0)
+}
+tracks/1/use_blend = true
+
+[sub_resource type="AnimationLibrary" id="AnimationLibrary_81eu0"]
+_data = {
+"RESET": SubResource("Animation_jc4v7"),
+"slide1": SubResource("Animation_ei357")
+}
+
+[node name="Cutscene1" type="Node2D"]
+script = ExtResource("1_hgfkt")
+
+[node name="gambar1" type="Sprite2D" parent="."]
+position = Vector2(575, 314.5)
+scale = Vector2(0.725, 0.70406)
+texture = ExtResource("2_wy6kl")
+
+[node name="ColorRect" type="ColorRect" parent="."]
+offset_left = -14.0
+offset_top = -16.0
+offset_right = 1164.0
+offset_bottom = 668.0
+color = Color(0, 0, 0, 1)
+
+[node name="Camera2D" type="Camera2D" parent="."]
+position = Vector2(568, 316)
+
+[node name="AnimationPlayer" type="AnimationPlayer" parent="."]
+libraries = {
+"": SubResource("AnimationLibrary_81eu0")
+}
+
+[node name="AudioStreamPlayer" type="AudioStreamPlayer" parent="."]

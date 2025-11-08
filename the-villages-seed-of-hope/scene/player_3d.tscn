@@ -1,0 +1,32 @@
+[gd_scene load_steps=5 format=3 uid="uid://b3umarlcwdrrs"]
+
+[ext_resource type="Script" path="res://scene/player_3d.gd" id="1_tkijd"]
+[ext_resource type="PackedScene" uid="uid://dodrts2y8jd5a" path="res://scene/bodyv_2.tscn" id="2_fm6ve"]
+
+[sub_resource type="CapsuleShape3D" id="CapsuleShape3D_d2st8"]
+radius = 0.374255
+
+[sub_resource type="SphereShape3D" id="SphereShape3D_tnkb3"]
+
+[node name="Player3D" type="CharacterBody3D"]
+script = ExtResource("1_tkijd")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.953285, 0)
+shape = SubResource("CapsuleShape3D_d2st8")
+
+[node name="Bodyv2" parent="." instance=ExtResource("2_fm6ve")]
+unique_name_in_owner = true
+
+[node name="Camera" type="Node3D" parent="."]
+unique_name_in_owner = true
+transform = Transform3D(1, 0, 0, 0, 0.881361, -0.472443, 0, 0.472443, 0.881361, 0, 1.72842, -0.267996)
+
+[node name="SpringArm3D" type="SpringArm3D" parent="Camera"]
+transform = Transform3D(-1, 0, -8.74228e-08, 0, 1, 0, 8.74228e-08, 0, -1, 0, 0, 0)
+shape = SubResource("SphereShape3D_tnkb3")
+spring_length = 8.0
+
+[node name="Camera3D" type="Camera3D" parent="Camera/SpringArm3D"]
+unique_name_in_owner = true
+transform = Transform3D(1, 8.88178e-15, 7.10543e-15, -1.06581e-14, 1, 2.98023e-08, 0, -2.98023e-08, 1, -6.99431e-07, -0.00157785, 8.00056)

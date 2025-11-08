@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://t4ijoexsgi0k"
+path="res://.godot/imported/walking-soundscape-200112.mp3-afa5ff7e596001e5b27d88f5f95c441d.mp3str"
+
+[deps]
+
+source_file="res://SoundEffect/Asset SoundEffect/game seed/walking-soundscape-200112.mp3"
+dest_files=["res://.godot/imported/walking-soundscape-200112.mp3-afa5ff7e596001e5b27d88f5f95c441d.mp3str"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

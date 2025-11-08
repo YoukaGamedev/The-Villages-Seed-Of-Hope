@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://8bvlv412twym"
+path="res://.godot/imported/www-y2mate.blog - Running Footsteps - Sound Effect.mp3-ac06d6fe089fe9acc41e8cff9ac715f9.mp3str"
+
+[deps]
+
+source_file="res://www-y2mate.blog - Running Footsteps - Sound Effect.mp3"
+dest_files=["res://.godot/imported/www-y2mate.blog - Running Footsteps - Sound Effect.mp3-ac06d6fe089fe9acc41e8cff9ac715f9.mp3str"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

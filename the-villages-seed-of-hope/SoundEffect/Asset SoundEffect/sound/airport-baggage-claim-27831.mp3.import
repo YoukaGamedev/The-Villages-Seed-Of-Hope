@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://oc3g32fac3rc"
+path="res://.godot/imported/airport-baggage-claim-27831.mp3-084a8085fad1ceb876bcc663edd2d521.mp3str"
+
+[deps]
+
+source_file="res://SoundEffect/Asset SoundEffect/sound/airport-baggage-claim-27831.mp3"
+dest_files=["res://.godot/imported/airport-baggage-claim-27831.mp3-084a8085fad1ceb876bcc663edd2d521.mp3str"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

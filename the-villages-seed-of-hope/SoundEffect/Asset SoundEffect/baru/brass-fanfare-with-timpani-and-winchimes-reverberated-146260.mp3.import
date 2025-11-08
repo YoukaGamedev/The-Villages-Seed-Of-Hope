@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://djh08i22t8jka"
+path="res://.godot/imported/brass-fanfare-with-timpani-and-winchimes-reverberated-146260.mp3-4da0af060005633c7e54da4d3e2a3085.mp3str"
+
+[deps]
+
+source_file="res://SoundEffect/Asset SoundEffect/baru/brass-fanfare-with-timpani-and-winchimes-reverberated-146260.mp3"
+dest_files=["res://.godot/imported/brass-fanfare-with-timpani-and-winchimes-reverberated-146260.mp3-4da0af060005633c7e54da4d3e2a3085.mp3str"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

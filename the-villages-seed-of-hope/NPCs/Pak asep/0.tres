@@ -1,0 +1,11 @@
+[gd_resource type="Resource" script_class="Dialogue" load_steps=3 format=3 uid="uid://ni4wmhgyb1jt"]
+
+[ext_resource type="Script" path="res://scene/dialogue.gd" id="1_mc7pl"]
+[ext_resource type="Resource" uid="uid://ccp8w25hpumjn" path="res://NPCs/Pak asep/1.tres" id="2_snfyu"]
+
+[resource]
+script = ExtResource("1_mc7pl")
+name = "Pak asep"
+dialogue = "Haduh Sampai Kapan Kemarau Terus begini, Bisa-bisa Aku Mati Kelaparan"
+path_option = ""
+options = Array[ExtResource("1_mc7pl")]([ExtResource("2_snfyu")])

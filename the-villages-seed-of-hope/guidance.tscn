@@ -1,0 +1,193 @@
+[gd_scene load_steps=10 format=3 uid="uid://b8rr2amwort4x"]
+
+[ext_resource type="Script" path="res://Guidance.gd" id="1_ay7od"]
+[ext_resource type="Theme" uid="uid://0vhr64kh0e2m" path="res://settings.tres" id="3_cdgfs"]
+[ext_resource type="Theme" path="res://text.tres" id="3_k2r85"]
+[ext_resource type="AudioStream" uid="uid://cc7prspktv8lc" path="res://SoundEffect/Asset SoundEffect/Suara membuka kertas-lembaran/15328_1460400839 (mp3cut.net).mp3" id="4_jw0kg"]
+[ext_resource type="AudioStream" uid="uid://da5dapxk4ksoa" path="res://buttonclibk.mp3" id="4_oky31"]
+
+[sub_resource type="Animation" id="Animation_vxa7c"]
+length = 0.001
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath(".:modulate")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Color(1, 1, 1, 1)]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("Button:modulate")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Color(1, 1, 1, 1)]
+}
+
+[sub_resource type="Animation" id="Animation_375wo"]
+resource_name = "close"
+length = 0.4
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath(".:modulate")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 0.4),
+"transitions": PackedFloat32Array(1, 1),
+"update": 0,
+"values": [Color(1, 1, 1, 1), Color(1, 1, 1, 0)]
+}
+
+[sub_resource type="Animation" id="Animation_3suii"]
+resource_name = "open"
+length = 2.0
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath(".:modulate")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 0.8),
+"transitions": PackedFloat32Array(1, 1),
+"update": 0,
+"values": [Color(1, 1, 1, 0), Color(1, 1, 1, 1)]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("Button:modulate")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(1.7, 2),
+"transitions": PackedFloat32Array(1, 1),
+"update": 0,
+"values": [Color(1, 1, 1, 0), Color(1, 1, 1, 1)]
+}
+tracks/2/type = "audio"
+tracks/2/imported = false
+tracks/2/enabled = true
+tracks/2/path = NodePath("AudioStreamPlayer2")
+tracks/2/interp = 1
+tracks/2/loop_wrap = true
+tracks/2/keys = {
+"clips": [{
+"end_offset": 0.0,
+"start_offset": 0.0,
+"stream": ExtResource("4_jw0kg")
+}],
+"times": PackedFloat32Array(0)
+}
+tracks/2/use_blend = true
+
+[sub_resource type="AnimationLibrary" id="AnimationLibrary_7preq"]
+_data = {
+"RESET": SubResource("Animation_vxa7c"),
+"close": SubResource("Animation_375wo"),
+"open": SubResource("Animation_3suii")
+}
+
+[node name="Guidance" type="Control"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_ay7od")
+
+[node name="ColorRect" type="ColorRect" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0, 0, 0, 0.392157)
+
+[node name="ColorRect2" type="ColorRect" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 170.0
+offset_top = 98.0
+offset_right = -155.0
+offset_bottom = -95.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0.583025, 0.467017, 0.033978, 1)
+
+[node name="ColorRect3" type="ColorRect" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 186.0
+offset_top = 115.0
+offset_right = -169.0
+offset_bottom = -199.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0, 0, 0, 0.505882)
+
+[node name="Label2" type="Label" parent="."]
+self_modulate = Color(0.866667, 0, 0.12549, 1)
+layout_mode = 1
+anchors_preset = -1
+anchor_right = 0.063
+anchor_bottom = 0.035
+offset_left = 530.0
+offset_top = 123.0
+offset_right = 548.424
+offset_bottom = 123.32
+theme = ExtResource("3_k2r85")
+text = "Baca Dulu"
+uppercase = true
+
+[node name="Label" type="Label" parent="."]
+layout_mode = 0
+offset_left = 199.0
+offset_top = 160.0
+offset_right = 959.0
+offset_bottom = 347.0
+theme = ExtResource("3_k2r85")
+text = "Note:
+WASD = Gerak
+Mouse = Camera
+Space = Lompat
+E = Interaksi
+Shift = Lari"
+
+[node name="Button" type="Button" parent="."]
+layout_mode = 0
+offset_left = 816.0
+offset_top = 479.0
+offset_right = 977.0
+offset_bottom = 513.0
+theme = ExtResource("3_cdgfs")
+text = "Skip"
+
+[node name="AnimationPlayer" type="AnimationPlayer" parent="."]
+libraries = {
+"": SubResource("AnimationLibrary_7preq")
+}
+
+[node name="AudioStreamPlayer" type="AudioStreamPlayer" parent="."]
+stream = ExtResource("4_oky31")
+
+[node name="AudioStreamPlayer2" type="AudioStreamPlayer" parent="."]
+
+[connection signal="pressed" from="Button" to="." method="_on_button_pressed"]

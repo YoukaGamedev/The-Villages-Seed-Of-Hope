@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://dktwjcgcn6bj7"
+path="res://.godot/imported/15154_1460387299 (mp3cut.net).mp3-cf085b1fdf27337e65062236b65a7245.mp3str"
+
+[deps]
+
+source_file="res://SoundEffect/Suara anomali mati/15154_1460387299 (mp3cut.net).mp3"
+dest_files=["res://.godot/imported/15154_1460387299 (mp3cut.net).mp3-cf085b1fdf27337e65062236b65a7245.mp3str"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

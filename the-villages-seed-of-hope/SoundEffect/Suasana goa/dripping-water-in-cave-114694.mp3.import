@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://dg85nhlaeocae"
+path="res://.godot/imported/dripping-water-in-cave-114694.mp3-50b4ba03e83e18c5bf9ca6d08cf85862.mp3str"
+
+[deps]
+
+source_file="res://SoundEffect/Suasana goa/dripping-water-in-cave-114694.mp3"
+dest_files=["res://.godot/imported/dripping-water-in-cave-114694.mp3-50b4ba03e83e18c5bf9ca6d08cf85862.mp3str"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

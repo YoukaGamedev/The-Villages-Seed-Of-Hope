@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://dbwre3dp0dkgr"
+path="res://.godot/imported/chatty-pigs-224472.mp3-4df44503834342b9aded402c1cbc5554.mp3str"
+
+[deps]
+
+source_file="res://SoundEffect/Suara si babi ngamuk/chatty-pigs-224472.mp3"
+dest_files=["res://.godot/imported/chatty-pigs-224472.mp3-4df44503834342b9aded402c1cbc5554.mp3str"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

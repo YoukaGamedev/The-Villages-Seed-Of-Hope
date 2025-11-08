@@ -1,0 +1,24 @@
+[remap]
+
+importer="wav"
+type="AudioStreamWAV"
+uid="uid://osihy1wx00vj"
+path="res://.godot/imported/wosh.wav-8d4f367dd5fcd8e63e58ef4524f1d858.sample"
+
+[deps]
+
+source_file="res://SoundEffect/Asset SoundEffect/Suara nge dash/wosh.wav"
+dest_files=["res://.godot/imported/wosh.wav-8d4f367dd5fcd8e63e58ef4524f1d858.sample"]
+
+[params]
+
+force/8_bit=false
+force/mono=false
+force/max_rate=false
+force/max_rate_hz=44100
+edit/trim=false
+edit/normalize=false
+edit/loop_mode=0
+edit/loop_begin=0
+edit/loop_end=-1
+compress/mode=0

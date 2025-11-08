@@ -1,0 +1,81 @@
+[gd_scene load_steps=8 format=3 uid="uid://i0vcm7ml2a4c"]
+
+[ext_resource type="Script" path="res://DManager.gd" id="1_vg2ql"]
+[ext_resource type="PackedScene" uid="uid://dbl7u8f0t1goi" path="res://scene/n_dialogue.tscn" id="2_68m1f"]
+[ext_resource type="Texture2D" uid="uid://kw5ty45k05js" path="res://assets/kenney_fantasy-ui-borders/PNG/Default/Border/panel-border-001.png" id="3_ahqoo"]
+[ext_resource type="LabelSettings" uid="uid://cyn8i4aopgmaj" path="res://fion.tres" id="3_uma3a"]
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_uiss4"]
+texture = ExtResource("3_ahqoo")
+texture_margin_left = 9.0
+texture_margin_top = 8.0
+texture_margin_right = 8.0
+texture_margin_bottom = 8.0
+expand_margin_left = 9.0
+expand_margin_right = 9.0
+
+[sub_resource type="Theme" id="Theme_fe4cn"]
+PanelContainer/styles/panel = SubResource("StyleBoxTexture_uiss4")
+
+[sub_resource type="LabelSettings" id="LabelSettings_oo1ml"]
+outline_size = 3
+outline_color = Color(0, 0, 0, 1)
+
+[node name="DManager" type="Node2D"]
+script = ExtResource("1_vg2ql")
+n_button = ExtResource("2_68m1f")
+
+[node name="UI" type="CanvasLayer" parent="."]
+unique_name_in_owner = true
+
+[node name="PanelContainer" type="PanelContainer" parent="UI"]
+anchors_preset = 7
+anchor_left = 0.5
+anchor_top = 1.0
+anchor_right = 0.5
+anchor_bottom = 1.0
+offset_left = -464.0
+offset_top = -291.0
+offset_right = 484.0
+offset_bottom = -61.0
+grow_horizontal = 2
+grow_vertical = 0
+theme = SubResource("Theme_fe4cn")
+
+[node name="VBoxContainer" type="VBoxContainer" parent="UI/PanelContainer"]
+texture_filter = 1
+layout_mode = 2
+
+[node name="HBoxContainer" type="HBoxContainer" parent="UI/PanelContainer/VBoxContainer"]
+texture_filter = 1
+custom_minimum_size = Vector2(0, 90)
+layout_mode = 2
+
+[node name="VBoxContainer" type="VBoxContainer" parent="UI/PanelContainer/VBoxContainer/HBoxContainer"]
+texture_filter = 1
+custom_minimum_size = Vector2(800, 170)
+layout_mode = 2
+
+[node name="Name" type="Label" parent="UI/PanelContainer/VBoxContainer/HBoxContainer/VBoxContainer"]
+unique_name_in_owner = true
+texture_filter = 1
+custom_minimum_size = Vector2(0, 40)
+layout_mode = 2
+theme_override_colors/font_shadow_color = Color(0, 0, 0, 1)
+theme_override_font_sizes/font_size = 20
+label_settings = ExtResource("3_uma3a")
+
+[node name="Dialogue" type="Label" parent="UI/PanelContainer/VBoxContainer/HBoxContainer/VBoxContainer"]
+unique_name_in_owner = true
+texture_filter = 1
+custom_minimum_size = Vector2(0, 170)
+layout_mode = 2
+label_settings = SubResource("LabelSettings_oo1ml")
+autowrap_mode = 3
+text_overrun_behavior = 4
+
+[node name="Options" type="VBoxContainer" parent="UI/PanelContainer/VBoxContainer/HBoxContainer"]
+unique_name_in_owner = true
+layout_mode = 2
+size_flags_horizontal = 3
+alignment = 1

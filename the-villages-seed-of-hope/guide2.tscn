@@ -1,0 +1,18 @@
+[gd_scene load_steps=3 format=3 uid="uid://dtcgk41cy4x06"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_hi7yd"]
+size = Vector3(3, 2, 1)
+
+[sub_resource type="BoxMesh" id="BoxMesh_ek7jr"]
+size = Vector3(3, 2, 1)
+
+[node name="Guide" type="Area3D"]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.5, 0)
+shape = SubResource("BoxShape3D_hi7yd")
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.523662, 0)
+visible = false
+mesh = SubResource("BoxMesh_ek7jr")

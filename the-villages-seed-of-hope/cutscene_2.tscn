@@ -1,0 +1,117 @@
+[gd_scene load_steps=8 format=3 uid="uid://cdhqy84uhv8xs"]
+
+[ext_resource type="Script" path="res://cutscene_2.gd" id="1_b6u2q"]
+[ext_resource type="Texture2D" uid="uid://c7le8oqe2wqr8" path="res://IMG-20240907-WA0015.jpg" id="2_wfhpn"]
+[ext_resource type="AudioStream" uid="uid://0yk0nkwhjse6" path="res://SoundEffect/zenaG1.mp3" id="3_goqqq"]
+[ext_resource type="AudioStream" uid="uid://c8gyua0lohwqd" path="res://SoundEffect/Suasana goa/mystic-forest-ambient-23812.mp3" id="4_t55st"]
+
+[sub_resource type="Animation" id="Animation_hnoh3"]
+length = 0.001
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("ColorRect:color")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Color(0, 0, 0, 1)]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("Camera2D:zoom")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector2(2, 2)]
+}
+
+[sub_resource type="Animation" id="Animation_u5g1t"]
+resource_name = "slide1"
+length = 16.0
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("ColorRect:color")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 0.5, 15.5, 15.9),
+"transitions": PackedFloat32Array(1, 1, 1, 1),
+"update": 0,
+"values": [Color(0, 0, 0, 1), Color(0, 0, 0, 0), Color(0, 0, 0, 0), Color(0, 0, 0, 1)]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("Camera2D:zoom")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0, 15.9),
+"transitions": PackedFloat32Array(1, 1),
+"update": 0,
+"values": [Vector2(2, 2), Vector2(1, 1)]
+}
+tracks/2/type = "audio"
+tracks/2/imported = false
+tracks/2/enabled = true
+tracks/2/path = NodePath("AudioStreamPlayer")
+tracks/2/interp = 1
+tracks/2/loop_wrap = true
+tracks/2/keys = {
+"clips": [{
+"end_offset": 0.0,
+"start_offset": 11.0026,
+"stream": ExtResource("3_goqqq")
+}, {
+"end_offset": 0.0,
+"start_offset": 0.0,
+"stream": null
+}],
+"times": PackedFloat32Array(0.2, 16)
+}
+tracks/2/use_blend = true
+
+[sub_resource type="AnimationLibrary" id="AnimationLibrary_4nshc"]
+_data = {
+"RESET": SubResource("Animation_hnoh3"),
+"slide1": SubResource("Animation_u5g1t")
+}
+
+[node name="Cutscene1" type="Node2D"]
+script = ExtResource("1_b6u2q")
+
+[node name="gambar1" type="Sprite2D" parent="."]
+position = Vector2(575, 314.5)
+scale = Vector2(0.725, 0.70406)
+texture = ExtResource("2_wfhpn")
+
+[node name="ColorRect" type="ColorRect" parent="."]
+offset_left = -14.0
+offset_top = -16.0
+offset_right = 1312.0
+offset_bottom = 749.0
+color = Color(0, 0, 0, 1)
+
+[node name="Camera2D" type="Camera2D" parent="."]
+position = Vector2(580, 321)
+zoom = Vector2(2, 2)
+
+[node name="AnimationPlayer" type="AnimationPlayer" parent="."]
+libraries = {
+"": SubResource("AnimationLibrary_4nshc")
+}
+
+[node name="AudioStreamPlayer" type="AudioStreamPlayer" parent="."]
+
+[node name="AudioStreamPlayer2" type="AudioStreamPlayer" parent="."]
+stream = ExtResource("4_t55st")
+volume_db = -15.0
+autoplay = true

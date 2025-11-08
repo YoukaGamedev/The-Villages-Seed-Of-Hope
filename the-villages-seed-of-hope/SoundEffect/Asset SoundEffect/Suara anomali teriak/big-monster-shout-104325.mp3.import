@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://p2wh6v68prcr"
+path="res://.godot/imported/big-monster-shout-104325.mp3-647c5cb5c28676bcb57299ce3bbdd4d8.mp3str"
+
+[deps]
+
+source_file="res://SoundEffect/Asset SoundEffect/Suara anomali teriak/big-monster-shout-104325.mp3"
+dest_files=["res://.godot/imported/big-monster-shout-104325.mp3-647c5cb5c28676bcb57299ce3bbdd4d8.mp3str"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

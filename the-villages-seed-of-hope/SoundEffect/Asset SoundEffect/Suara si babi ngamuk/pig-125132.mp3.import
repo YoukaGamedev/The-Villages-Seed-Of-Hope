@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://bpffjr3ttitrl"
+path="res://.godot/imported/pig-125132.mp3-46668fa20b85f2e6a8487bf16803a20f.mp3str"
+
+[deps]
+
+source_file="res://SoundEffect/Asset SoundEffect/Suara si babi ngamuk/pig-125132.mp3"
+dest_files=["res://.godot/imported/pig-125132.mp3-46668fa20b85f2e6a8487bf16803a20f.mp3str"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

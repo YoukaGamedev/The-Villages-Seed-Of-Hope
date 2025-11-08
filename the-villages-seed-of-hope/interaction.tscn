@@ -1,0 +1,16 @@
+[gd_scene load_steps=3 format=3 uid="uid://cx6syxcd4sf2c"]
+
+[ext_resource type="Script" path="res://Sepuh.gd" id="1_kodxk"]
+
+[sub_resource type="CapsuleShape3D" id="CapsuleShape3D_aupll"]
+radius = 3.79794
+height = 7.99477
+
+[node name="Interaction" type="Area3D"]
+script = ExtResource("1_kodxk")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="."]
+shape = SubResource("CapsuleShape3D_aupll")
+
+[connection signal="body_entered" from="." to="." method="_on_body_entered"]
+[connection signal="body_exited" from="." to="." method="_on_body_exited"]

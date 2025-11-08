@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://60gotjtlpu05"
+path="res://.godot/imported/game-music-loop-6-144641.mp3-053ae89b427cdab715b8a274d86d2f3a.mp3str"
+
+[deps]
+
+source_file="res://SoundEffect/Asset SoundEffect/sound/game-music-loop-6-144641.mp3"
+dest_files=["res://.godot/imported/game-music-loop-6-144641.mp3-053ae89b427cdab715b8a274d86d2f3a.mp3str"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

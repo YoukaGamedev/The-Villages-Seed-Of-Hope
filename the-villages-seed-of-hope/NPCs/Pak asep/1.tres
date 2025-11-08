@@ -1,0 +1,10 @@
+[gd_resource type="Resource" script_class="Dialogue" load_steps=2 format=3 uid="uid://ccp8w25hpumjn"]
+
+[ext_resource type="Script" path="res://scene/dialogue.gd" id="1_dfiej"]
+
+[resource]
+script = ExtResource("1_dfiej")
+name = ""
+dialogue = ""
+path_option = "Lanjut"
+options = Array[ExtResource("1_dfiej")]([])

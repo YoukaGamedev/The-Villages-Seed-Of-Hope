@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://v22hqu2jqe6p"
+path="res://.godot/imported/AllVideo_1722731821168(1).mp3-74645bdf1e03b23eb093ddc49b212b81.mp3str"
+
+[deps]
+
+source_file="res://SoundEffect/Asset SoundEffect/baru/AllVideo_1722731821168(1).mp3"
+dest_files=["res://.godot/imported/AllVideo_1722731821168(1).mp3-74645bdf1e03b23eb093ddc49b212b81.mp3str"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

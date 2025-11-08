@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://bjnye1n8l5pm4"
+path="res://.godot/imported/anomali mukul.mp3-a233132623d311f84574ffad03f0e0e6.mp3str"
+
+[deps]
+
+source_file="res://SoundEffect/anomali mukul.mp3"
+dest_files=["res://.godot/imported/anomali mukul.mp3-a233132623d311f84574ffad03f0e0e6.mp3str"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

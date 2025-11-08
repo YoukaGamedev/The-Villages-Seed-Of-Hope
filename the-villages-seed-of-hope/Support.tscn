@@ -1,0 +1,134 @@
+[gd_scene load_steps=9 format=3 uid="uid://cxxx3i4otl18r"]
+
+[ext_resource type="Script" path="res://Support.gd" id="1_431li"]
+[ext_resource type="Texture2D" uid="uid://dppbbi5fon5ua" path="res://garena-removebg-preview.png" id="2_12tys"]
+[ext_resource type="AudioStream" uid="uid://da5dapxk4ksoa" path="res://buttonclibk.mp3" id="2_57l6q"]
+[ext_resource type="Texture2D" uid="uid://bs7ghdsomlfw8" path="res://tencent-removebg-preview.png" id="3_tf4ku"]
+
+[sub_resource type="Animation" id="Animation_83v6k"]
+length = 0.001
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("ColorRect:color")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Color(0, 0, 0, 1)]
+}
+
+[sub_resource type="Animation" id="Animation_jtdfb"]
+resource_name = "fade in"
+length = 3.0
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("ColorRect:color")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(1, 3),
+"transitions": PackedFloat32Array(1, 1),
+"update": 0,
+"values": [Color(0, 0, 0, 1), Color(0, 0, 0, 0)]
+}
+
+[sub_resource type="Animation" id="Animation_wtd1n"]
+resource_name = "fade out"
+length = 3.0
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("ColorRect:color")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 2.1),
+"transitions": PackedFloat32Array(1, 1),
+"update": 0,
+"values": [Color(0, 0, 0, 0), Color(0, 0, 0, 1)]
+}
+
+[sub_resource type="AnimationLibrary" id="AnimationLibrary_rgyix"]
+_data = {
+"RESET": SubResource("Animation_83v6k"),
+"fade in": SubResource("Animation_jtdfb"),
+"fade out": SubResource("Animation_wtd1n")
+}
+
+[node name="support" type="Node2D"]
+script = ExtResource("1_431li")
+
+[node name="bg" type="ColorRect" parent="."]
+offset_right = 1169.0
+offset_bottom = 664.0
+color = Color(0, 0, 0, 1)
+
+[node name="Label" type="Label" parent="."]
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = 493.0
+offset_top = 464.0
+offset_right = 652.0
+offset_bottom = 487.0
+grow_horizontal = 2
+grow_vertical = 2
+size_flags_horizontal = 4
+text = "Game Didukung Oleh:
+"
+
+[node name="Label2" type="Label" parent="."]
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -323.0
+offset_top = 167.0
+offset_right = 1501.0
+offset_bottom = 379.0
+grow_horizontal = 2
+grow_vertical = 2
+size_flags_horizontal = 4
+text = "desa yang mengalami masalah gagal 
+panen(gambar nya sesuaikan dengan 3D), dan digambarkan juga sebuah tempat berupa gua yang didalamnya terdapat benih
+ yang bisa menyelamatkan desa dari masalah kegagalan panen tersebut."
+horizontal_alignment = 1
+
+[node name="ColorRect" type="ColorRect" parent="."]
+offset_left = -14.0
+offset_top = -16.0
+offset_right = 1171.0
+offset_bottom = 661.0
+color = Color(0, 0, 0, 1)
+
+[node name="AnimationPlayer" type="AnimationPlayer" parent="."]
+libraries = {
+"": SubResource("AnimationLibrary_rgyix")
+}
+
+[node name="AudioStreamPlayer" type="AudioStreamPlayer" parent="."]
+stream = ExtResource("2_57l6q")
+autoplay = true
+
+[node name="TextureRect" type="TextureRect" parent="."]
+offset_left = 449.0
+offset_top = 543.0
+offset_right = 685.0
+offset_bottom = 779.0
+scale = Vector2(0.3, 0.3)
+texture = ExtResource("2_12tys")
+
+[node name="TextureRect2" type="TextureRect" parent="."]
+offset_left = 594.0
+offset_top = 543.0
+offset_right = 830.0
+offset_bottom = 779.0
+scale = Vector2(0.3, 0.3)
+texture = ExtResource("3_tf4ku")

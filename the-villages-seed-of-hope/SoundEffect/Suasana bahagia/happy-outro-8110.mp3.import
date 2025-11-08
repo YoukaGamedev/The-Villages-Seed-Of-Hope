@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://t46uveyecohf"
+path="res://.godot/imported/happy-outro-8110.mp3-e220cc4ac3a8ffe774db5eb0506cef28.mp3str"
+
+[deps]
+
+source_file="res://SoundEffect/Suasana bahagia/happy-outro-8110.mp3"
+dest_files=["res://.godot/imported/happy-outro-8110.mp3-e220cc4ac3a8ffe774db5eb0506cef28.mp3str"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

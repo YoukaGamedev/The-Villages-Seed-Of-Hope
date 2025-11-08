@@ -1,0 +1,72 @@
+[gd_scene load_steps=7 format=3 uid="uid://bli1al3eh0dop"]
+
+[ext_resource type="PackedScene" uid="uid://cl74nolccobht" path="res://slot.tscn" id="1_xbbpx"]
+[ext_resource type="Script" path="res://inventori.gd" id="1_xxbrd"]
+[ext_resource type="Texture2D" uid="uid://bnjilnciq1jo4" path="res://IMG-20240901-WA0036-removebg-preview.png" id="2_r77xr"]
+[ext_resource type="Texture2D" uid="uid://dyysffxbb82hy" path="res://IMG-20240901-WA0035-removebg-preview.png" id="3_8pc6x"]
+[ext_resource type="AudioStream" uid="uid://da5dapxk4ksoa" path="res://buttonclibk.mp3" id="5_1x7ou"]
+[ext_resource type="Theme" uid="uid://ykuaot67xkdc" path="res://settings.tres" id="5_6mm1l"]
+
+[node name="inventori" type="Control"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_xxbrd")
+
+[node name="slot" parent="." instance=ExtResource("1_xbbpx")]
+self_modulate = Color(1, 1, 0, 1)
+layout_mode = 1
+offset_left = 535.0
+offset_top = -132.0
+offset_right = 605.0
+offset_bottom = -62.0
+
+[node name="TextureRect" parent="slot" index="0"]
+texture = ExtResource("2_r77xr")
+
+[node name="slot2" parent="." instance=ExtResource("1_xbbpx")]
+self_modulate = Color(1, 1, 0, 1)
+layout_mode = 1
+offset_left = 543.0
+offset_top = 121.0
+offset_right = 613.0
+offset_bottom = 191.0
+
+[node name="TextureRect" parent="slot2" index="0"]
+texture = ExtResource("3_8pc6x")
+
+[node name="slot3" parent="." instance=ExtResource("1_xbbpx")]
+self_modulate = Color(1, 1, 0, 1)
+layout_mode = 1
+offset_left = 407.0
+offset_top = -15.0
+offset_right = 477.0
+offset_bottom = 55.0
+
+[node name="slot4" parent="." instance=ExtResource("1_xbbpx")]
+self_modulate = Color(1, 1, 0, 1)
+layout_mode = 1
+offset_left = 673.0
+offset_top = -7.0
+offset_right = 743.0
+offset_bottom = 63.0
+
+[node name="Button" type="Button" parent="."]
+layout_mode = 0
+offset_left = 533.0
+offset_top = 335.0
+offset_right = 619.0
+offset_bottom = 362.0
+theme = ExtResource("5_6mm1l")
+text = "Back"
+
+[node name="inv" type="AudioStreamPlayer" parent="."]
+stream = ExtResource("5_1x7ou")
+
+[connection signal="pressed" from="Button" to="." method="_on_button_pressed"]
+
+[editable path="slot"]
+[editable path="slot2"]

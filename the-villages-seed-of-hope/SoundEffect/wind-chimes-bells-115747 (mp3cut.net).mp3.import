@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://b6ceagkmcf4ct"
+path="res://.godot/imported/wind-chimes-bells-115747 (mp3cut.net).mp3-044092e2df3d3cb087585ddb313e06ac.mp3str"
+
+[deps]
+
+source_file="res://SoundEffect/wind-chimes-bells-115747 (mp3cut.net).mp3"
+dest_files=["res://.godot/imported/wind-chimes-bells-115747 (mp3cut.net).mp3-044092e2df3d3cb087585ddb313e06ac.mp3str"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

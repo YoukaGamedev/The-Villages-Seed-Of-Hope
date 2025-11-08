@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://cecbjhdgi6rp2"
+path="res://.godot/imported/ui_correct_button2-103167.mp3-de9322bbb8689a9f43e58d47e2fd8ef6.mp3str"
+
+[deps]
+
+source_file="res://SoundEffect/Asset SoundEffect/sound/ui_correct_button2-103167.mp3"
+dest_files=["res://.godot/imported/ui_correct_button2-103167.mp3-de9322bbb8689a9f43e58d47e2fd8ef6.mp3str"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

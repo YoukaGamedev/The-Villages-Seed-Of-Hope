@@ -1,0 +1,24 @@
+[remap]
+
+importer="wav"
+type="AudioStreamWAV"
+uid="uid://burj1wv8nhpst"
+path="res://.godot/imported/mixkit-animated-small-group-applause-523.wav-31f061d1fb957501c3e1c87a25574d3e.sample"
+
+[deps]
+
+source_file="res://SoundEffect/Asset SoundEffect/musik pilih sesukamu jal/mixkit-animated-small-group-applause-523.wav"
+dest_files=["res://.godot/imported/mixkit-animated-small-group-applause-523.wav-31f061d1fb957501c3e1c87a25574d3e.sample"]
+
+[params]
+
+force/8_bit=false
+force/mono=false
+force/max_rate=false
+force/max_rate_hz=44100
+edit/trim=false
+edit/normalize=false
+edit/loop_mode=0
+edit/loop_begin=0
+edit/loop_end=-1
+compress/mode=0

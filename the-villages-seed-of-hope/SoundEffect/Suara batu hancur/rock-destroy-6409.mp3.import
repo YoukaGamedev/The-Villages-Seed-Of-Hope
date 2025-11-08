@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://d2c32ntdctpdx"
+path="res://.godot/imported/rock-destroy-6409.mp3-a12f2b9002546a479e8ba81d9f60682a.mp3str"
+
+[deps]
+
+source_file="res://SoundEffect/Suara batu hancur/rock-destroy-6409.mp3"
+dest_files=["res://.godot/imported/rock-destroy-6409.mp3-a12f2b9002546a479e8ba81d9f60682a.mp3str"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

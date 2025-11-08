@@ -1,0 +1,56 @@
+[gd_scene load_steps=8 format=3 uid="uid://cvletjhcmqw2k"]
+
+[ext_resource type="Script" path="res://Health.gd" id="1_8n3rq"]
+[ext_resource type="PackedScene" uid="uid://df6plmfphx1hi" path="res://scene/test.tscn" id="2_23pr7"]
+[ext_resource type="PackedScene" uid="uid://uygvx7afqqi6" path="res://game_over.tscn" id="3_jb36v"]
+
+[sub_resource type="ViewportTexture" id="ViewportTexture_lqq2w"]
+viewport_path = NodePath("Leo/Health/SubViewport")
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_spoib"]
+bg_color = Color(0.85098, 0, 0.00392157, 1)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_34j5f"]
+bg_color = Color(0, 0.721569, 0.317647, 1)
+
+[sub_resource type="LabelSettings" id="LabelSettings_3pvx8"]
+
+[node name="Health" type="Sprite3D"]
+texture = SubResource("ViewportTexture_lqq2w")
+script = ExtResource("1_8n3rq")
+
+[node name="VBoxContainer" type="VBoxContainer" parent="."]
+offset_right = 40.0
+offset_bottom = 40.0
+
+[node name="Panel" type="Panel" parent="VBoxContainer"]
+layout_mode = 2
+
+[node name="Health" type="ProgressBar" parent="VBoxContainer/Panel"]
+layout_mode = 0
+offset_left = 5.0
+offset_top = 25.0
+offset_right = 205.0
+offset_bottom = 48.0
+theme_override_colors/font_color = Color(0.952941, 0.94902, 0.972549, 1)
+theme_override_styles/background = SubResource("StyleBoxFlat_spoib")
+theme_override_styles/fill = SubResource("StyleBoxFlat_34j5f")
+value = 100.0
+
+[node name="Health text" type="Label" parent="VBoxContainer/Panel"]
+layout_mode = 0
+offset_left = 1.0
+offset_top = 2.0
+offset_right = 201.0
+offset_bottom = 25.0
+text = "Health"
+label_settings = SubResource("LabelSettings_3pvx8")
+
+[node name="test" parent="VBoxContainer" instance=ExtResource("2_23pr7")]
+
+[node name="gameOver" parent="VBoxContainer" instance=ExtResource("3_jb36v")]
+visible = false
+layout_mode = 2
+
+[node name="SubViewport" type="SubViewport" parent="."]
+size = Vector2i(200, 30)

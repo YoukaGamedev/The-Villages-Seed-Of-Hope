@@ -1,0 +1,24 @@
+[remap]
+
+importer="wav"
+type="AudioStreamWAV"
+uid="uid://braxq0ux7iiau"
+path="res://.godot/imported/mixkit-game-level-completed-2059.wav-4943727ebbb80bf746ad266187197dd3.sample"
+
+[deps]
+
+source_file="res://SoundEffect/Asset SoundEffect/musik pilih sesukamu jal/mixkit-game-level-completed-2059.wav"
+dest_files=["res://.godot/imported/mixkit-game-level-completed-2059.wav-4943727ebbb80bf746ad266187197dd3.sample"]
+
+[params]
+
+force/8_bit=false
+force/mono=false
+force/max_rate=false
+force/max_rate_hz=44100
+edit/trim=false
+edit/normalize=false
+edit/loop_mode=0
+edit/loop_begin=0
+edit/loop_end=-1
+compress/mode=0

@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://dy1gf244686xo"
+path="res://.godot/imported/city-ambience-9272.mp3-e47e95345fcc5a0c75cf1eca8726dcb5.mp3str"
+
+[deps]
+
+source_file="res://SoundEffect/Asset SoundEffect/deesa dan kota/city-ambience-9272.mp3"
+dest_files=["res://.godot/imported/city-ambience-9272.mp3-e47e95345fcc5a0c75cf1eca8726dcb5.mp3str"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://dgpvth80wc6nr"
+path="res://.godot/imported/10397_1372095269.mp3-3ac40251283346a8a69e8b8c4f5c16d6.mp3str"
+
+[deps]
+
+source_file="res://SoundEffect/Suasana melawan boss fight/10397_1372095269.mp3"
+dest_files=["res://.godot/imported/10397_1372095269.mp3-3ac40251283346a8a69e8b8c4f5c16d6.mp3str"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

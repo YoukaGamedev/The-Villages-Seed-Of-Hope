@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://be44am4ot5lq3"
+path="res://.godot/imported/Sound Effect - Success Fanfare Trumpets #anysoundeffects #soundeffects #success #fanfare #trumpets_.mp3-dc16a763d3bb5d1694ccd9f5ac88d08d.mp3str"
+
+[deps]
+
+source_file="res://SoundEffect/Asset SoundEffect/baru/Sound Effect - Success Fanfare Trumpets #anysoundeffects #soundeffects #success #fanfare #trumpets_.mp3"
+dest_files=["res://.godot/imported/Sound Effect - Success Fanfare Trumpets #anysoundeffects #soundeffects #success #fanfare #trumpets_.mp3-dc16a763d3bb5d1694ccd9f5ac88d08d.mp3str"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

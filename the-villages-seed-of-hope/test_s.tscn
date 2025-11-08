@@ -1,0 +1,70 @@
+[gd_scene load_steps=5 format=3 uid="uid://dfg1lfi5clq8i"]
+
+[ext_resource type="PackedScene" uid="uid://cl74nolccobht" path="res://slot.tscn" id="1_3y0q2"]
+[ext_resource type="PackedScene" uid="uid://d2doig51d07lp" path="res://passive_s.tscn" id="2_aenfh"]
+
+[sub_resource type="PlaceholderTexture2D" id="PlaceholderTexture2D_t2i5s"]
+
+[sub_resource type="PlaceholderTexture2D" id="PlaceholderTexture2D_upeb1"]
+
+[node name="TestS" type="Node2D"]
+
+[node name="UI" type="Control" parent="."]
+layout_mode = 3
+anchors_preset = 0
+offset_right = 40.0
+offset_bottom = 40.0
+
+[node name="Inventory" type="GridContainer" parent="UI"]
+layout_mode = 0
+offset_left = 417.0
+offset_top = 543.0
+offset_right = 709.0
+offset_bottom = 613.0
+columns = 4
+
+[node name="slot" parent="UI/Inventory" instance=ExtResource("1_3y0q2")]
+layout_mode = 2
+
+[node name="TextureRect" parent="UI/Inventory/slot" index="0"]
+texture = SubResource("PlaceholderTexture2D_t2i5s")
+slot_type = 1
+ATK = 2
+
+[node name="slot2" parent="UI/Inventory" instance=ExtResource("1_3y0q2")]
+layout_mode = 2
+
+[node name="TextureRect" parent="UI/Inventory/slot2" index="0"]
+texture = SubResource("PlaceholderTexture2D_upeb1")
+slot_type = 3
+ATK = 4
+
+[node name="slot3" parent="UI/Inventory" instance=ExtResource("1_3y0q2")]
+layout_mode = 2
+
+[node name="slot4" parent="UI/Inventory" instance=ExtResource("1_3y0q2")]
+layout_mode = 2
+
+[node name="Character" type="Control" parent="UI"]
+anchors_preset = 0
+offset_right = 40.0
+offset_bottom = 40.0
+
+[node name="PassiveS" parent="UI/Character" instance=ExtResource("2_aenfh")]
+layout_mode = 1
+offset_left = 968.0
+offset_top = 421.0
+offset_right = 1038.0
+offset_bottom = 491.0
+slot_type = 1
+
+[node name="PassiveS2" parent="UI/Character" instance=ExtResource("2_aenfh")]
+layout_mode = 1
+offset_left = 969.0
+offset_top = 502.0
+offset_right = 1039.0
+offset_bottom = 572.0
+slot_type = 3
+
+[editable path="UI/Inventory/slot"]
+[editable path="UI/Inventory/slot2"]

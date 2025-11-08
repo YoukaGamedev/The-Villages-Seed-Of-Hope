@@ -1,0 +1,18 @@
+[gd_scene load_steps=3 format=3 uid="uid://b4ygyo6kn3ygo"]
+
+[ext_resource type="Script" path="res://hutanT.gd" id="1_fn0ae"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_6qvv6"]
+size = Vector3(0.678894, 4, 7)
+
+[node name="Portal" type="Area3D"]
+script = ExtResource("1_fn0ae")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.0536804, 1.5, 0)
+shape = SubResource("BoxShape3D_6qvv6")
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="."]
+visible = false
+
+[connection signal="body_entered" from="." to="." method="_on_body_entered"]
