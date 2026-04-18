@@ -11,7 +11,7 @@
 [ext_resource type="PackedScene" uid="uid://bcthcbpmmsdoq" path="res://game_over.tscn" id="6_074og"]
 [ext_resource type="Script" uid="uid://drkcldqg6y627" path="res://scene/dialogue.gd" id="7_wroup"]
 [ext_resource type="AudioStream" uid="uid://4lcd8raj3hxe" path="res://playbutton.mp3" id="8_nbmnw"]
-[ext_resource type="Script" uid="uid://ccsxkjfi3wj8l" path="res://InteractDetector.gd" id="8_ycdy4"]
+[ext_resource type="Script" uid="uid://ccsxkjfi3wj8l" path="res://Sepuh.gd" id="8_ycdy4"]
 [ext_resource type="PackedScene" uid="uid://dej6n6egqjhao" path="res://HUTAN 1.glb" id="9_0v3v7"]
 [ext_resource type="Texture2D" uid="uid://df5xuc0y6e6h3" path="res://assets/Rocks/Textures/color_atlas.png" id="10_bgg11"]
 [ext_resource type="PackedScene" uid="uid://b8i3fl3smkxs8" path="res://guide.tscn" id="11_3j1ul"]

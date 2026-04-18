@@ -1,7 +1,7 @@
 extends Node2D
 
 @export var n_button : PackedScene
-@onready var player = get_tree().current_scene.find_child("MC")
+var player
 @onready var hud = get_tree().current_scene.find_child("HUD")
 
 var dialogue : Dialogue:

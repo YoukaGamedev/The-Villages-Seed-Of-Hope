@@ -9,7 +9,7 @@ var potion = load("res://IMG-20240901-WA0035-removebg-preview.png")
 var obj = load("res://IMG-20240901-WA0038-removebg-preview.png")
 
 func _ready() -> void:
-	usePaculPotion()
+	pass
 
 func _on_button_pressed():
 	inventori.visible = false
@@ -43,7 +43,7 @@ func usePaculPotion():
 	$slot/TextureRect.ATK = 1
 	$slot2/TextureRect.texture = potion
 	$slot2/TextureRect.ATK = 5
-	$slot3/TextureRect.texture = obj
-	$slot3/TextureRect.ATK = 1
+	#$slot3/TextureRect.texture = obj
+	#$slot3/TextureRect.ATK = 1
 	
 	

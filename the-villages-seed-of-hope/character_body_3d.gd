@@ -38,6 +38,7 @@ var invincible_time := 0.0
 
 
 func _ready() -> void:
+	DManager.player = self
 	Input.mouse_mode = Input.MOUSE_MODE_CAPTURED
 	progress_bar.max_value = max_health
 	progress_bar.value = current_health
