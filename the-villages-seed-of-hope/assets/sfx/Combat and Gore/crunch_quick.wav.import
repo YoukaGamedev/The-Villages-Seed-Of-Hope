@@ -1,0 +1,24 @@
+[remap]
+
+importer="wav"
+type="AudioStreamWAV"
+uid="uid://cttj7fcx5skpv"
+path="res://.godot/imported/crunch_quick.wav-5ed83e0b36db1193a40211d6e8e34a74.sample"
+
+[deps]
+
+source_file="res://assets/sfx/Combat and Gore/crunch_quick.wav"
+dest_files=["res://.godot/imported/crunch_quick.wav-5ed83e0b36db1193a40211d6e8e34a74.sample"]
+
+[params]
+
+force/8_bit=false
+force/mono=false
+force/max_rate=false
+force/max_rate_hz=44100
+edit/trim=false
+edit/normalize=false
+edit/loop_mode=0
+edit/loop_begin=0
+edit/loop_end=-1
+compress/mode=2

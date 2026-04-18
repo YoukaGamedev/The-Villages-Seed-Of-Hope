@@ -1,7 +1,23 @@
-[gd_scene load_steps=3 format=3 uid="uid://b3q68hcmm5xn3"]
+[gd_scene load_steps=7 format=3 uid="uid://b3q68hcmm5xn3"]
 
-[ext_resource type="Script" path="res://settings.gd" id="1_vxm5m"]
+[ext_resource type="Script" uid="uid://yvmva0qv2jxj" path="res://settings.gd" id="1_vxm5m"]
 [ext_resource type="AudioStream" uid="uid://da5dapxk4ksoa" path="res://buttonclibk.mp3" id="2_1ubcw"]
+[ext_resource type="FontFile" uid="uid://ch6idmsau1i7" path="res://assets/fonts/MysteryQuest-Regular.ttf" id="2_gc0em"]
+[ext_resource type="Theme" uid="uid://0qwrmwmrl5b1" path="res://resources/button.tres" id="3_cj1lu"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_gc0em"]
+content_margin_left = 4.0
+content_margin_top = 4.0
+content_margin_right = 4.0
+content_margin_bottom = 4.0
+bg_color = Color(0.7900845, 0.62108463, 0, 1)
+corner_radius_top_left = 4
+corner_radius_top_right = 4
+corner_radius_bottom_right = 4
+corner_radius_bottom_left = 4
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_cj1lu"]
+bg_color = Color(0.9254902, 1, 0, 1)
 
 [node name="Settings" type="Control"]
 layout_mode = 3
@@ -19,7 +35,7 @@ anchor_right = 1.0
 anchor_bottom = 1.0
 grow_horizontal = 2
 grow_vertical = 2
-color = Color(0.188235, 0.176471, 0.160784, 0.905882)
+color = Color(0, 0, 0, 0.90588236)
 
 [node name="ColorRect2" type="ColorRect" parent="."]
 layout_mode = 1
@@ -27,39 +43,44 @@ anchors_preset = 15
 anchor_right = 1.0
 anchor_bottom = 1.0
 offset_left = 123.0
-offset_top = 72.0
+offset_top = 158.0
 offset_right = -102.0
-offset_bottom = -79.0
+offset_bottom = -210.0
 grow_horizontal = 2
 grow_vertical = 2
-color = Color(0.482353, 0.360784, 0, 1)
+color = Color(0.27729034, 0.20211443, 4.813075e-08, 1)
 
 [node name="Label" type="Label" parent="."]
 layout_mode = 0
 offset_left = 197.0
-offset_top = 123.0
+offset_top = 209.0
 offset_right = 325.0
-offset_bottom = 146.0
+offset_bottom = 232.0
 theme_override_colors/font_shadow_color = Color(0, 0, 0, 1)
+theme_override_fonts/font = ExtResource("2_gc0em")
 text = "Volume"
 
 [node name="Label2" type="Label" parent="."]
 layout_mode = 0
 offset_left = 228.0
-offset_top = 201.0
+offset_top = 287.0
 offset_right = 356.0
-offset_bottom = 224.0
+offset_bottom = 310.0
 theme_override_colors/font_shadow_color = Color(0, 0, 0, 1)
+theme_override_fonts/font = ExtResource("2_gc0em")
 text = "Mute"
 
 [node name="volume" type="HSlider" parent="."]
-self_modulate = Color(0.741176, 0.823529, 0, 1)
 layout_mode = 0
 offset_left = 176.0
-offset_top = 149.0
+offset_top = 235.0
 offset_right = 989.0
-offset_bottom = 170.0
+offset_bottom = 256.0
+theme_override_styles/slider = SubResource("StyleBoxFlat_gc0em")
+theme_override_styles/grabber_area = SubResource("StyleBoxFlat_cj1lu")
 value = 70.0
+tick_count = 10
+ticks_position = 2
 
 [node name="mute" type="CheckBox" parent="."]
 layout_mode = 1
@@ -67,19 +88,25 @@ anchors_preset = -1
 anchor_right = 0.021
 anchor_bottom = 0.019
 offset_left = 182.0
-offset_top = 180.0
+offset_top = 266.0
 offset_right = 205.16
-offset_bottom = 203.24
+offset_bottom = 289.24
 scale = Vector2(2, 2)
 
 [node name="back" type="Button" parent="."]
-layout_mode = 0
-offset_left = 459.0
-offset_top = 464.0
-offset_right = 711.0
-offset_bottom = 503.0
-theme_override_colors/font_color = Color(1, 1, 1, 1)
-theme_override_colors/font_outline_color = Color(0, 0, 0, 1)
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -126.0
+offset_top = 42.5
+offset_right = 126.0
+offset_bottom = 81.5
+grow_horizontal = 2
+grow_vertical = 2
+theme = ExtResource("3_cj1lu")
 theme_override_font_sizes/font_size = 22
 text = "Back"
 flat = true

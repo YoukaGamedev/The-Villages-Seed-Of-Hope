@@ -1,8 +1,9 @@
 extends Area3D
 
-var coins = 0
-@onready var coin = $"../gameM/VBoxContainer/CanvasLayer/coinS"
+@onready var coin = $"../HUD/coinS"
 @onready var audio_stream_player_2 = $"../AudioStreamPlayer2"
+
+var coins = 0
 
 func _add_coin():
 	coins += 1

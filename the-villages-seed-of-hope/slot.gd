@@ -1,9 +1,7 @@
 extends PanelContainer
 class_name Slot
 
-
 @onready var texture_rect = $TextureRect
-
 @export_enum("NONE:0","HEAD:1","BODY:2","LEG:3", "ACTIVE:4") var slot_type : int
 
 func _get_drag_data(at_position):
@@ -33,4 +31,3 @@ func _get_preview():
 	return preview
 	
 	
-

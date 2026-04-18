@@ -1,49 +1,96 @@
 extends CharacterBody3D
 
-@onready var mc = $"../MC"
-
+@onready var mc: CharacterBody3D = get_tree().current_scene.find_child("MC")
 @onready var nav: NavigationAgent3D = $NavigationAgent3D
+@onready var anim: AnimationPlayer = $"babi hutan RIG(idle dan lari)/AnimationPlayer"
 
-var speed = 11.5
-var accel = 3.0
-var current_path_index : int=0
-var direction : Vector3
-@onready var anim = $"babi hutan RIG(idle dan lari)/AnimationPlayer"
+@export var speed := 11.5
+@export var accel := 6.0
+@export var gravity := 18.0
 
+var chasing := false
 
 func _ready():
-	set_physics_process(false)
-	anim.play("Idle")
+	nav.max_speed = speed
+	#nav.path_desired_distance = 0.4
+	#nav.target_desired_distance = 0.6
+	#nav.avoidance_enabled = true
+	play_anim("Idle")
 
-func _process(_delta):
-	direction = mc.global_position
-	
-func _physics_process(_delta):
-	var current_location = global_position
-	var next_location = nav.get_next_path_position()
-	var new_velocity = (next_location - current_location).normalized() * speed
-	look_at(Vector3(mc.global_position.x, global_position.y, mc.global_position.z), Vector3.UP)
-	velocity = new_velocity
-	
-	#velocity = new_velocity.move_toward(new_velocity, .25)
+func _physics_process(delta):
+	if !chasing or mc == null:
+		stop_movement(delta)
+		return
+
+	# === UPDATE TARGET ===
+	nav.target_position = mc.global_position
+	var next_pos := nav.get_next_path_position()
+
+	var dir := next_pos - global_position
+	dir.y = 0
+
+	if dir.length() < 0.1:
+		stop_movement(delta)
+		return
+
+	dir = dir.normalized()
+
+	# === HORIZONTAL MOVE ===
+	var target_vel := dir * speed
+	velocity.x = move_toward(velocity.x, target_vel.x, accel * delta)
+	velocity.z = move_toward(velocity.z, target_vel.z, accel * delta)
+
+	# === GRAVITY ===
+	if not is_on_floor():
+		velocity.y -= gravity * delta
+	else:
+		velocity.y = -1
+
+	# === NAVIGATION AVOIDANCE ===
+	nav.set_velocity(velocity)
+
 	move_and_slide()
 
-func update_target_location(target_location):
-	nav.target_position = target_location
+	# === ROTATION ===
+	look_at(
+		Vector3(mc.global_position.x, global_position.y, mc.global_position.z),
+		Vector3.UP
+	)
 
-func move_towards(target:Vector3):
-	var direction = (target - position).normalized()
+	play_anim("lari")
 
-func _on_navigation_agent_3d_target_reached():
-	print("in range")
+# =====================
+# HELPER
+# =====================
+func stop_movement(delta):
+	velocity.x = move_toward(velocity.x, 0, accel * delta)
+	velocity.z = move_toward(velocity.z, 0, accel * delta)
+	if is_on_floor():
+		velocity.y = -1
+	move_and_slide()
+	play_anim("Idle")
 
+func play_anim(name: String):
+	if anim.current_animation != name:
+		anim.play(name)
 
+# =====================
+# AREA SIGNAL
+# =====================
 func _on_area_3d_body_entered(body):
 	if body == mc:
-		set_physics_process(true)
-		anim.play("lari")
-
+		chasing = true
+		play_anim("lari")
+		$Label3D.visible = false
 
 func _on_dead_body_entered(body):
-	if body.name == "MC":
-		get_tree().change_scene_to_file("res://game_over.tscn")
+	if body == mc:
+		await get_tree().create_timer(1.0).timeout
+		get_parent()._on_player_died()
+
+
+func _on_dialogue_2_body_entered(body: Node3D) -> void:
+	if body == mc:
+		chasing = false
+		velocity = Vector3.ZERO
+		play_anim("Idle")

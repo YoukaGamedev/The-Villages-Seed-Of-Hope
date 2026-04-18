@@ -1,0 +1,64 @@
+[gd_scene load_steps=3 format=3 uid="uid://cp4ahxljxy8kh"]
+
+[ext_resource type="Script" uid="uid://7k8oov0r8mo5" path="res://scene/loading.gd" id="1_qb5h4"]
+[ext_resource type="Texture2D" uid="uid://byix2fiu8wm12" path="res://IMG-20240915-WA0008.jpg" id="2_bxkk0"]
+
+[node name="Loading" type="Control"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_qb5h4")
+
+[node name="ColorRect" type="TextureRect" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("2_bxkk0")
+expand_mode = 1
+
+[node name="ColorRect2" type="ColorRect" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0, 0, 0, 0.5529412)
+
+[node name="Label" type="Label" parent="."]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -49.5
+offset_top = -14.0
+offset_right = 49.5
+offset_bottom = 14.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_font_sizes/font_size = 20
+text = "Loading...."
+
+[node name="count" type="Label" parent="."]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -21.0
+offset_top = 20.0
+offset_right = 19.0
+offset_bottom = 43.0
+grow_horizontal = 2
+grow_vertical = 2
+text = "0.0"
+horizontal_alignment = 1

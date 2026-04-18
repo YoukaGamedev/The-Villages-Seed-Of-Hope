@@ -1,7 +1,7 @@
 [gd_scene load_steps=8 format=3 uid="uid://c3145o3bxw8vl"]
 
-[ext_resource type="Script" path="res://intro.gd" id="1_kmilb"]
-[ext_resource type="Texture2D" uid="uid://b34pdeydcw7k5" path="res://introL.png" id="2_euqed"]
+[ext_resource type="Script" uid="uid://ctij3edcg17ib" path="res://intro.gd" id="1_kmilb"]
+[ext_resource type="Texture2D" uid="uid://cw4lgcxjtqd40" path="res://assets/images/smk.png" id="2_7a8ye"]
 [ext_resource type="AudioStream" uid="uid://63nnmibjvt6y" path="res://soundintro.mp3" id="3_isbfs"]
 
 [sub_resource type="Animation" id="Animation_83v6k"]
@@ -53,25 +53,43 @@ tracks/0/keys = {
 
 [sub_resource type="AnimationLibrary" id="AnimationLibrary_rgyix"]
 _data = {
-"RESET": SubResource("Animation_83v6k"),
-"fade in": SubResource("Animation_jtdfb"),
-"fade out": SubResource("Animation_wtd1n")
+&"RESET": SubResource("Animation_83v6k"),
+&"fade in": SubResource("Animation_jtdfb"),
+&"fade out": SubResource("Animation_wtd1n")
 }
 
-[node name="intro" type="Node2D"]
+[node name="intro" type="Control"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
 script = ExtResource("1_kmilb")
 
 [node name="bg" type="ColorRect" parent="."]
+layout_mode = 0
 offset_right = 1165.0
 offset_bottom = 654.0
 color = Color(0, 0, 0, 1)
 
-[node name="Sprite2D" type="Sprite2D" parent="."]
-position = Vector2(578, 311)
-scale = Vector2(0.2, 0.2)
-texture = ExtResource("2_euqed")
+[node name="TextureRect" type="TextureRect" parent="."]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -20.0
+offset_top = -20.0
+offset_right = 20.0
+offset_bottom = 20.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("2_7a8ye")
 
 [node name="ColorRect" type="ColorRect" parent="."]
+layout_mode = 0
 offset_left = -14.0
 offset_top = -18.0
 offset_right = 1174.0
@@ -80,7 +98,7 @@ color = Color(0, 0, 0, 1)
 
 [node name="AnimationPlayer" type="AnimationPlayer" parent="."]
 libraries = {
-"": SubResource("AnimationLibrary_rgyix")
+&"": SubResource("AnimationLibrary_rgyix")
 }
 
 [node name="AudioStreamPlayer" type="AudioStreamPlayer" parent="."]

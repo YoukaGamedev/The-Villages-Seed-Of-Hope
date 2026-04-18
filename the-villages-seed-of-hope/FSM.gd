@@ -3,7 +3,6 @@ extends Node3D
 var currentS: State
 var previousS: State
 
-
 func _ready():
 	currentS = get_child(0) as State
 	previousS = currentS

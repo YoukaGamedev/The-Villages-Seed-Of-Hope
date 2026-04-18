@@ -1,7 +1,10 @@
-[gd_scene load_steps=24 format=4 uid="uid://co55jphjkeipq"]
+[gd_scene load_steps=23 format=4 uid="uid://co55jphjkeipq"]
 
-[ext_resource type="Script" path="res://character_body_3d.gd" id="1_xosvx"]
+[ext_resource type="Script" uid="uid://cnju5ihly2aly" path="res://character_body_3d.gd" id="1_xosvx"]
+[ext_resource type="FontFile" uid="uid://btd6cb2pi0lyi" path="res://assets/fonts/RobotoSerif-Italic-VariableFont_GRAD,opsz,wdth,wght.ttf" id="2_tj03v"]
+[ext_resource type="AudioStream" uid="uid://c4jqdtrankn6t" path="res://assets/sfx/Human/cough_short.wav" id="3_dkpq6"]
 [ext_resource type="PackedScene" uid="uid://dodrts2y8jd5a" path="res://scene/bodyv_2.tscn" id="3_yewsj"]
+[ext_resource type="AudioStream" uid="uid://dcj2ij4hvll64" path="res://assets/sfx/Human/belch_1.wav" id="4_rfg37"]
 
 [sub_resource type="Image" id="Image_a2dty"]
 data = {
@@ -1624,58 +1627,6 @@ ProgressBar/fonts/font = SubResource("FontFile_vblff")
 ProgressBar/styles/background = SubResource("StyleBoxFlat_0c82f")
 ProgressBar/styles/fill = SubResource("StyleBoxFlat_7f4uv")
 
-[sub_resource type="Animation" id="Animation_2gbbp"]
-length = 0.001
-tracks/0/type = "value"
-tracks/0/imported = false
-tracks/0/enabled = true
-tracks/0/path = NodePath(".:modulate")
-tracks/0/interp = 1
-tracks/0/loop_wrap = true
-tracks/0/keys = {
-"times": PackedFloat32Array(0),
-"transitions": PackedFloat32Array(1),
-"update": 0,
-"values": [Color(1, 1, 1, 1)]
-}
-
-[sub_resource type="Animation" id="Animation_22rfq"]
-resource_name = "in"
-tracks/0/type = "value"
-tracks/0/imported = false
-tracks/0/enabled = true
-tracks/0/path = NodePath(".:modulate")
-tracks/0/interp = 1
-tracks/0/loop_wrap = true
-tracks/0/keys = {
-"times": PackedFloat32Array(0, 0.933333),
-"transitions": PackedFloat32Array(-2, 1),
-"update": 0,
-"values": [Color(1, 1, 1, 0), Color(1, 1, 1, 1)]
-}
-
-[sub_resource type="Animation" id="Animation_iqv66"]
-resource_name = "out"
-tracks/0/type = "value"
-tracks/0/imported = false
-tracks/0/enabled = true
-tracks/0/path = NodePath(".:modulate")
-tracks/0/interp = 1
-tracks/0/loop_wrap = true
-tracks/0/keys = {
-"times": PackedFloat32Array(0, 0.933333),
-"transitions": PackedFloat32Array(-2, 1),
-"update": 0,
-"values": [Color(1, 1, 1, 1), Color(1, 1, 1, 0)]
-}
-
-[sub_resource type="AnimationLibrary" id="AnimationLibrary_leins"]
-_data = {
-"RESET": SubResource("Animation_2gbbp"),
-"in": SubResource("Animation_22rfq"),
-"out": SubResource("Animation_iqv66")
-}
-
 [sub_resource type="SphereShape3D" id="SphereShape3D_3iw5l"]
 
 [sub_resource type="CapsuleShape3D" id="CapsuleShape3D_2lj28"]
@@ -1697,26 +1648,24 @@ theme = SubResource("Theme_uxial")
 value = 100.0
 show_percentage = false
 
-[node name="hint" type="Label" parent="UI"]
-visible = false
-texture_filter = 1
-anchors_preset = 8
-anchor_left = 0.5
-anchor_top = 0.5
-anchor_right = 0.5
-anchor_bottom = 0.5
-offset_left = -30.5
-offset_top = 168.5
-offset_right = 30.5
-offset_bottom = 191.5
+[node name="Debug" type="Label" parent="UI"]
+offset_left = 59.0
+offset_top = 64.0
+offset_right = 204.0
+offset_bottom = 113.0
+theme_override_fonts/font = ExtResource("2_tj03v")
+theme_override_font_sizes/font_size = 13
+text = "Debug"
+autowrap_mode = 3
+
+[node name="DamageFlash" type="ColorRect" parent="UI"]
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
 grow_horizontal = 2
 grow_vertical = 2
-text = "Interact"
-
-[node name="hint" type="AnimationPlayer" parent="UI/hint"]
-libraries = {
-"": SubResource("AnimationLibrary_leins")
-}
+mouse_filter = 2
+color = Color(0.9843137, 0.019607844, 0, 0)
 
 [node name="Camera" type="Node3D" parent="."]
 unique_name_in_owner = true
@@ -1737,3 +1686,13 @@ unique_name_in_owner = true
 [node name="CollisionShape3D" type="CollisionShape3D" parent="."]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.18661, 0.108031)
 shape = SubResource("CapsuleShape3D_2lj28")
+
+[node name="CoughShort" type="AudioStreamPlayer" parent="."]
+stream = ExtResource("3_dkpq6")
+bus = &"SFX"
+
+[node name="Belch1" type="AudioStreamPlayer" parent="."]
+stream = ExtResource("4_rfg37")
+bus = &"SFX"
+
+[node name="OmniLight3D" type="OmniLight3D" parent="."]

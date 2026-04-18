@@ -1,21 +1,28 @@
 [gd_scene load_steps=6 format=3 uid="uid://bcthcbpmmsdoq"]
 
-[ext_resource type="Script" path="res://gameOver.gd" id="1_jjmve"]
+[ext_resource type="Script" uid="uid://dslv44tcr2kvr" path="res://gameOver.gd" id="1_jjmve"]
 [ext_resource type="Texture2D" uid="uid://byix2fiu8wm12" path="res://IMG-20240915-WA0008.jpg" id="2_6gg4b"]
-[ext_resource type="Theme" path="res://text.tres" id="3_7nc2k"]
-[ext_resource type="Theme" uid="uid://0vhr64kh0e2m" path="res://settings.tres" id="4_v0qhe"]
+[ext_resource type="Theme" uid="uid://cpevjq4om8k50" path="res://text.tres" id="3_7nc2k"]
+[ext_resource type="Theme" uid="uid://0qwrmwmrl5b1" path="res://resources/button.tres" id="4_ftari"]
 [ext_resource type="AudioStream" uid="uid://1nmrks7bn7b7" path="res://SoundEffect/kena duri/male-death-sound-128357.mp3" id="5_ja8bu"]
 
 [node name="gameOver" type="Control"]
 layout_mode = 3
-anchors_preset = 0
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
 script = ExtResource("1_jjmve")
 
 [node name="TextureRect" type="TextureRect" parent="."]
-self_modulate = Color(1, 1, 1, 0.447059)
-layout_mode = 0
-offset_right = 1176.0
-offset_bottom = 666.0
+self_modulate = Color(0.5211406, 0.5211406, 0.5211405, 1)
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
 texture = ExtResource("2_6gg4b")
 expand_mode = 2
 
@@ -25,9 +32,9 @@ layout_mode = 1
 anchors_preset = -1
 anchor_bottom = 0.5
 offset_left = 383.0
-offset_top = 115.0
+offset_top = 178.0
 offset_right = 762.0
-offset_bottom = 211.0
+offset_bottom = 274.0
 grow_horizontal = 2
 grow_vertical = 2
 theme = ExtResource("3_7nc2k")
@@ -36,6 +43,7 @@ text = "Game Over"
 horizontal_alignment = 1
 
 [node name="Label2" type="Label" parent="."]
+visible = false
 layout_mode = 1
 anchors_preset = -1
 anchor_bottom = 0.5
@@ -57,7 +65,7 @@ offset_top = 353.0
 offset_right = 721.0
 offset_bottom = 416.0
 scale = Vector2(0.7, 0.7)
-theme = ExtResource("4_v0qhe")
+theme = ExtResource("4_ftari")
 theme_override_font_sizes/font_size = 40
 text = "Restart"
 expand_icon = true
@@ -69,7 +77,7 @@ offset_top = 411.0
 offset_right = 714.0
 offset_bottom = 466.0
 scale = Vector2(0.7, 0.7)
-theme = ExtResource("4_v0qhe")
+theme = ExtResource("4_ftari")
 theme_override_font_sizes/font_size = 34
 text = "Quit"
 expand_icon = true

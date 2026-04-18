@@ -1,6 +1,6 @@
 [gd_scene load_steps=13 format=4 uid="uid://xa6xlvibe7nj"]
 
-[ext_resource type="Script" path="res://Enemy.gd" id="1_qhwwc"]
+[ext_resource type="Script" uid="uid://ce7wr1kao0g25" path="res://Enemy.gd" id="1_qhwwc"]
 [ext_resource type="AudioStream" uid="uid://uu34vqint7m3" path="res://SoundEffect/Suara si babi ngamuk/pig-125132.mp3" id="2_e4v67"]
 
 [sub_resource type="StandardMaterial3D" id="StandardMaterial3D_uv2lj"]
@@ -8835,9 +8835,9 @@ tracks/332/keys = PackedFloat32Array(0, 1, -0.632516, 0.799244, -1.08013, 0.2, 1
 
 [sub_resource type="AnimationLibrary" id="AnimationLibrary_bo108"]
 _data = {
-"Idle": SubResource("Animation_ur8e5"),
-"lari": SubResource("Animation_edliw"),
-"rigAction": SubResource("Animation_uahlh")
+&"Idle": SubResource("Animation_ur8e5"),
+&"lari": SubResource("Animation_edliw"),
+&"rigAction": SubResource("Animation_uahlh")
 }
 
 [sub_resource type="CapsuleShape3D" id="CapsuleShape3D_nchxv"]
@@ -8845,6 +8845,7 @@ radius = 0.822674
 height = 2.78583
 
 [node name="Enemy" type="CharacterBody3D" groups=["Enemy"]]
+transform = Transform3D(3, 0, 0, 0, 3, 0, 0, 0, 3, 0, 0, 0)
 script = ExtResource("1_qhwwc")
 
 [node name="babi hutan RIG(idle dan lari)" type="Node3D" parent="."]
@@ -13475,7 +13476,7 @@ transform = Transform3D(1.13922, 0, 0, 0, 1.13922, 0, 0, 0, 1.13922, 0, 0, 0)
 
 [node name="AnimationPlayer" type="AnimationPlayer" parent="babi hutan RIG(idle dan lari)"]
 libraries = {
-"": SubResource("AnimationLibrary_bo108")
+&"": SubResource("AnimationLibrary_bo108")
 }
 autoplay = "Idle"
 
@@ -13483,17 +13484,10 @@ autoplay = "Idle"
 transform = Transform3D(5.21813e-10, -4.37083e-08, -1, -0.999929, -0.0119377, 0, -0.0119377, 0.999929, -4.37114e-08, 0.288196, 0.365489, 0)
 shape = SubResource("CapsuleShape3D_nchxv")
 
-[node name="NavigationAgent3D" type="NavigationAgent3D" parent="."]
-path_desired_distance = 13.84
-target_desired_distance = 2.0
-path_height_offset = 1.99
-path_max_distance = 3.51
-path_postprocessing = 1
-time_horizon_agents = 2.05
-time_horizon_obstacles = 2.0
-max_speed = 1.0
-debug_enabled = true
-
 [node name="AudioStreamPlayer3D" type="AudioStreamPlayer3D" parent="."]
 
-[connection signal="target_reached" from="NavigationAgent3D" to="." method="_on_navigation_agent_3d_target_reached"]
+[node name="NavigationAgent3D" type="NavigationAgent3D" parent="."]
+path_desired_distance = 100.0
+target_desired_distance = 100.0
+path_max_distance = 100.01
+debug_enabled = true

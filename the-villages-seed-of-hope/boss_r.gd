@@ -1,21 +1,21 @@
 extends Node3D
 
 @onready var transition = $transition
-@onready var pause = $pause
-var paused = false
+@onready var pause = $HUD/pause
 @onready var mc = $MC
-@onready var guidance = $Guidance
+@onready var guidance = $HUD/Guidance
 @onready var color_rect = $transition/ColorRect
-@onready var inventori = $inventori
+@onready var inventori = $HUD/inventori
 @onready var wall_1: StaticBody3D = $wall/wall1
 @onready var wall_2: StaticBody3D = $wall/wall2
-
 @onready var boss_trigger_area = $wall/arena
 @onready var anomali: CharacterBody3D = $Anomali
+@onready var game_over: Control = $HUD/gameOver
 
 
 var in_boss_arena = false
 var boss_defeated = false
+var paused = false
 
 
 func _ready():
@@ -56,7 +56,6 @@ func deactivate_boss_arena():
 	$wall/wall2/CollisionShape3D.set_deferred("disabled", true)
 
 
-
 func pauseMenu():
 	if paused:
 		pause.hide()
@@ -78,5 +77,7 @@ func on_boss_defeated():
 	deactivate_boss_arena()
 
 func _on_player_died():
-	# Pastikan perubahan scene terjadi setelah pemain mati
-	get_tree().change_scene_to_file("res://game_oveBr.tscn")
+	await get_tree().create_timer(0.1).timeout
+	game_over.visible = true
+	Engine.time_scale = 0
+	Input.mouse_mode = Input.MOUSE_MODE_VISIBLE

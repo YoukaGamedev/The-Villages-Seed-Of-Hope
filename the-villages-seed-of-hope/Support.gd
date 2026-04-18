@@ -1,8 +1,9 @@
-extends Node2D
+extends Control
 
 func _ready():
 	$AnimationPlayer.play("fade in")
-	await get_tree().create_timer(3). timeout
+	await get_tree().create_timer(7). timeout
 	$AnimationPlayer.play("fade out")
-	await get_tree().create_timer(3). timeout
-	get_tree().change_scene_to_file("res://menu.tscn")
+	await get_tree().create_timer(7). timeout
+	get_tree().change_scene_to_file("res://scene/loading.tscn")
+	LoadingManager.load_scene("res://menu.tscn")

@@ -1,7 +1,6 @@
-[gd_scene load_steps=14 format=4 uid="uid://croiteye287ee"]
+[gd_scene load_steps=12 format=4 uid="uid://croiteye287ee"]
 
-[ext_resource type="Script" path="res://sepuhh.gd" id="1_5hmp8"]
-[ext_resource type="Script" path="res://Sepuh.gd" id="3_j6686"]
+[ext_resource type="Script" uid="uid://ddghn43l7dkmc" path="res://NPCDialogue.gd" id="1_5hmp8"]
 
 [sub_resource type="StandardMaterial3D" id="StandardMaterial3D_x6x85"]
 resource_name = "kulit.003"
@@ -815,14 +814,11 @@ tracks/56/keys = PackedFloat32Array(0, 1, -0.235347, 0.148612, 0.81224)
 
 [sub_resource type="AnimationLibrary" id="AnimationLibrary_5voc0"]
 _data = {
-"ArmatureAction": SubResource("Animation_wpbje")
+&"ArmatureAction": SubResource("Animation_wpbje")
 }
 
 [sub_resource type="CapsuleShape3D" id="CapsuleShape3D_awwni"]
 height = 1.62106
-
-[sub_resource type="SphereShape3D" id="SphereShape3D_ol5y7"]
-radius = 4.14711
 
 [node name="Sepuh" type="CharacterBody3D"]
 script = ExtResource("1_5hmp8")
@@ -1595,19 +1591,10 @@ transform = Transform3D(0.429261, 0, 0, 0, 0.429261, 0, 0, 0, 0.429261, 0.5, 9.5
 
 [node name="AnimationPlayer" type="AnimationPlayer" parent="sesepuh(duduk)"]
 libraries = {
-"": SubResource("AnimationLibrary_5voc0")
+&"": SubResource("AnimationLibrary_5voc0")
 }
 autoplay = "ArmatureAction"
 
 [node name="CollisionShape3D" type="CollisionShape3D" parent="."]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.241917, 0.00258577)
 shape = SubResource("CapsuleShape3D_awwni")
-
-[node name="SepuhArea" type="Area3D" parent="."]
-script = ExtResource("3_j6686")
-
-[node name="CollisionShape3D" type="CollisionShape3D" parent="SepuhArea"]
-shape = SubResource("SphereShape3D_ol5y7")
-
-[connection signal="body_entered" from="SepuhArea" to="SepuhArea" method="_on_body_entered"]
-[connection signal="body_exited" from="SepuhArea" to="SepuhArea" method="_on_body_exited"]

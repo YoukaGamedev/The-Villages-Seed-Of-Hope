@@ -1,0 +1,22 @@
+[gd_scene load_steps=4 format=3 uid="uid://bjmlmtvqyfheo"]
+
+[ext_resource type="Script" uid="uid://dinqlqtesdm2b" path="res://scripts/enemy_spawner.gd" id="1_hgipb"]
+[ext_resource type="PackedScene" uid="uid://bcsggr6u7fsao" path="res://scene/kroco.tscn" id="2_1aeu8"]
+
+[sub_resource type="CylinderShape3D" id="CylinderShape3D_1aeu8"]
+height = 22.899414
+radius = 27.578125
+
+[node name="EnemySpawner" type="Node3D"]
+script = ExtResource("1_hgipb")
+enemy_scene = ExtResource("2_1aeu8")
+spawn_count = 2
+spawn_height = -4.0
+
+[node name="PlayerDetector" type="Area3D" parent="."]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="PlayerDetector"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.012939453, 0)
+shape = SubResource("CylinderShape3D_1aeu8")
+
+[connection signal="body_entered" from="PlayerDetector" to="." method="_on_player_detector_body_entered"]

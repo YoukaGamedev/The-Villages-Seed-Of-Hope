@@ -1,6 +1,6 @@
 [gd_scene load_steps=3 format=3 uid="uid://cx6syxcd4sf2c"]
 
-[ext_resource type="Script" path="res://Sepuh.gd" id="1_kodxk"]
+[ext_resource type="Script" uid="uid://ccsxkjfi3wj8l" path="res://InteractDetector.gd" id="1_kodxk"]
 
 [sub_resource type="CapsuleShape3D" id="CapsuleShape3D_aupll"]
 radius = 3.79794

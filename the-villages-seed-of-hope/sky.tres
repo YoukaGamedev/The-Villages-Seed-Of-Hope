@@ -16,8 +16,8 @@ domain_warp_type = 2
 
 [sub_resource type="NoiseTexture2D" id="NoiseTexture2D_l1xud"]
 height = 526
-color_ramp = SubResource("Gradient_8tbtb")
 noise = SubResource("FastNoiseLite_fyxi4")
+color_ramp = SubResource("Gradient_8tbtb")
 
 [sub_resource type="ProceduralSkyMaterial" id="ProceduralSkyMaterial_bb57q"]
 sky_top_color = Color(0.594198, 0.397896, 0.244395, 1)

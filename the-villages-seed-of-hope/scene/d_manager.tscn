@@ -1,9 +1,10 @@
-[gd_scene load_steps=8 format=3 uid="uid://i0vcm7ml2a4c"]
+[gd_scene load_steps=9 format=3 uid="uid://i0vcm7ml2a4c"]
 
-[ext_resource type="Script" path="res://DManager.gd" id="1_vg2ql"]
+[ext_resource type="Script" uid="uid://btot5aggoaw4p" path="res://DManager.gd" id="1_vg2ql"]
 [ext_resource type="PackedScene" uid="uid://dbl7u8f0t1goi" path="res://scene/n_dialogue.tscn" id="2_68m1f"]
 [ext_resource type="Texture2D" uid="uid://kw5ty45k05js" path="res://assets/kenney_fantasy-ui-borders/PNG/Default/Border/panel-border-001.png" id="3_ahqoo"]
 [ext_resource type="LabelSettings" uid="uid://cyn8i4aopgmaj" path="res://fion.tres" id="3_uma3a"]
+[ext_resource type="Script" uid="uid://dou11bsbja6mo" path="res://scripts/label.gd" id="5_1wmf2"]
 
 [sub_resource type="StyleBoxTexture" id="StyleBoxTexture_uiss4"]
 texture = ExtResource("3_ahqoo")
@@ -28,7 +29,15 @@ n_button = ExtResource("2_68m1f")
 [node name="UI" type="CanvasLayer" parent="."]
 unique_name_in_owner = true
 
+[node name="ColorRect" type="ColorRect" parent="UI"]
+offset_left = 102.0
+offset_top = 357.0
+offset_right = 1071.0
+offset_bottom = 590.0
+color = Color(0, 0, 0, 0.5137255)
+
 [node name="PanelContainer" type="PanelContainer" parent="UI"]
+modulate = Color(1, 1, 0.19215687, 1)
 anchors_preset = 7
 anchor_left = 0.5
 anchor_top = 1.0
@@ -63,6 +72,7 @@ custom_minimum_size = Vector2(0, 40)
 layout_mode = 2
 theme_override_colors/font_shadow_color = Color(0, 0, 0, 1)
 theme_override_font_sizes/font_size = 20
+text = "rizal"
 label_settings = ExtResource("3_uma3a")
 
 [node name="Dialogue" type="Label" parent="UI/PanelContainer/VBoxContainer/HBoxContainer/VBoxContainer"]
@@ -70,9 +80,11 @@ unique_name_in_owner = true
 texture_filter = 1
 custom_minimum_size = Vector2(0, 170)
 layout_mode = 2
+text = "hahhahahaha"
 label_settings = SubResource("LabelSettings_oo1ml")
 autowrap_mode = 3
 text_overrun_behavior = 4
+script = ExtResource("5_1wmf2")
 
 [node name="Options" type="VBoxContainer" parent="UI/PanelContainer/VBoxContainer/HBoxContainer"]
 unique_name_in_owner = true

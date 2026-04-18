@@ -1,9 +1,10 @@
-[gd_scene load_steps=10 format=3 uid="uid://b8rr2amwort4x"]
+[gd_scene load_steps=11 format=3 uid="uid://b8rr2amwort4x"]
 
-[ext_resource type="Script" path="res://Guidance.gd" id="1_ay7od"]
-[ext_resource type="Theme" uid="uid://0vhr64kh0e2m" path="res://settings.tres" id="3_cdgfs"]
-[ext_resource type="Theme" path="res://text.tres" id="3_k2r85"]
+[ext_resource type="Script" uid="uid://5lolwb7r5r6r" path="res://Guidance.gd" id="1_ay7od"]
+[ext_resource type="FontFile" uid="uid://ch6idmsau1i7" path="res://assets/fonts/MysteryQuest-Regular.ttf" id="2_lfhtv"]
+[ext_resource type="Theme" uid="uid://cpevjq4om8k50" path="res://text.tres" id="3_k2r85"]
 [ext_resource type="AudioStream" uid="uid://cc7prspktv8lc" path="res://SoundEffect/Asset SoundEffect/Suara membuka kertas-lembaran/15328_1460400839 (mp3cut.net).mp3" id="4_jw0kg"]
+[ext_resource type="Theme" uid="uid://0qwrmwmrl5b1" path="res://resources/button.tres" id="4_kqylh"]
 [ext_resource type="AudioStream" uid="uid://da5dapxk4ksoa" path="res://buttonclibk.mp3" id="4_oky31"]
 
 [sub_resource type="Animation" id="Animation_vxa7c"]
@@ -94,9 +95,9 @@ tracks/2/use_blend = true
 
 [sub_resource type="AnimationLibrary" id="AnimationLibrary_7preq"]
 _data = {
-"RESET": SubResource("Animation_vxa7c"),
-"close": SubResource("Animation_375wo"),
-"open": SubResource("Animation_3suii")
+&"RESET": SubResource("Animation_vxa7c"),
+&"close": SubResource("Animation_375wo"),
+&"open": SubResource("Animation_3suii")
 }
 
 [node name="Guidance" type="Control"]
@@ -128,7 +129,7 @@ offset_right = -155.0
 offset_bottom = -95.0
 grow_horizontal = 2
 grow_vertical = 2
-color = Color(0.583025, 0.467017, 0.033978, 1)
+color = Color(0.2784314, 0.20392157, 0, 1)
 
 [node name="ColorRect3" type="ColorRect" parent="."]
 layout_mode = 1
@@ -141,10 +142,9 @@ offset_right = -169.0
 offset_bottom = -199.0
 grow_horizontal = 2
 grow_vertical = 2
-color = Color(0, 0, 0, 0.505882)
+color = Color(0, 0, 0, 1)
 
 [node name="Label2" type="Label" parent="."]
-self_modulate = Color(0.866667, 0, 0.12549, 1)
 layout_mode = 1
 anchors_preset = -1
 anchor_right = 0.063
@@ -153,8 +153,10 @@ offset_left = 530.0
 offset_top = 123.0
 offset_right = 548.424
 offset_bottom = 123.32
-theme = ExtResource("3_k2r85")
+theme_override_fonts/font = ExtResource("2_lfhtv")
 text = "Baca Dulu"
+horizontal_alignment = 1
+vertical_alignment = 1
 uppercase = true
 
 [node name="Label" type="Label" parent="."]
@@ -177,12 +179,12 @@ offset_left = 816.0
 offset_top = 479.0
 offset_right = 977.0
 offset_bottom = 513.0
-theme = ExtResource("3_cdgfs")
+theme = ExtResource("4_kqylh")
 text = "Skip"
 
 [node name="AnimationPlayer" type="AnimationPlayer" parent="."]
 libraries = {
-"": SubResource("AnimationLibrary_7preq")
+&"": SubResource("AnimationLibrary_7preq")
 }
 
 [node name="AudioStreamPlayer" type="AudioStreamPlayer" parent="."]

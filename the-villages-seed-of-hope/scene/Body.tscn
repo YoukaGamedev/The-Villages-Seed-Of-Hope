@@ -1,7 +1,12 @@
-[gd_scene load_steps=112 format=4 uid="uid://bbsnpdbprygep"]
+[gd_scene load_steps=117 format=4 uid="uid://bbsnpdbprygep"]
 
-[ext_resource type="Script" path="res://scene/body.gd" id="1_0kbgx"]
 [ext_resource type="Texture2D" uid="uid://bkhf0xwkbeyhi" path="res://Skeleton_Mage_skeleton_texture.png" id="1_a8lxi"]
+[ext_resource type="Script" uid="uid://12a6jursdoo7" path="res://scripts/enemyBody.gd" id="1_b333y"]
+[ext_resource type="AudioStream" uid="uid://dpxfpnta6bx1h" path="res://assets/sfx/Other/whoosh_2.wav" id="3_b333y"]
+[ext_resource type="AudioStream" uid="uid://gbbs01nhio6r" path="res://assets/sfx/Combat and Gore/bone_snap.wav" id="3_xej5x"]
+[ext_resource type="AudioStream" uid="uid://dlosglc333fc1" path="res://assets/sfx/Footsteps/foley_footstep_concrete_4.wav" id="5_2ush1"]
+[ext_resource type="AudioStream" uid="uid://csl0oym5stp0h" path="res://assets/sfx/Combat and Gore/crunch.wav" id="5_ac5de"]
+[ext_resource type="AudioStream" uid="uid://b8fjxmf4mj038" path="res://assets/sfx/Footsteps/foley_footstep_concrete_1.wav" id="6_b333y"]
 
 [sub_resource type="StandardMaterial3D" id="StandardMaterial3D_cf4s2"]
 resource_name = "skeleton"
@@ -1065,6 +1070,21 @@ tracks/103/path = NodePath("Rig/Skeleton3D:handIK.r")
 tracks/103/interp = 1
 tracks/103/loop_wrap = true
 tracks/103/keys = PackedFloat32Array(0, 1, 1, 1, 1)
+tracks/104/type = "audio"
+tracks/104/imported = false
+tracks/104/enabled = true
+tracks/104/path = NodePath("AudioStreamPlayer")
+tracks/104/interp = 1
+tracks/104/loop_wrap = true
+tracks/104/keys = {
+"clips": [{
+"end_offset": 0.0,
+"start_offset": 0.0,
+"stream": ExtResource("3_b333y")
+}],
+"times": PackedFloat32Array(0.7)
+}
+tracks/104/use_blend = true
 
 [sub_resource type="Animation" id="Animation_mmo07"]
 resource_name = "1H_Melee_Attack_Jump_Chop"
@@ -18632,6 +18652,21 @@ tracks/103/path = NodePath("Rig/Skeleton3D:handIK.r")
 tracks/103/interp = 1
 tracks/103/loop_wrap = true
 tracks/103/keys = PackedFloat32Array(0, 1, 1, 1, 1)
+tracks/104/type = "audio"
+tracks/104/imported = false
+tracks/104/enabled = true
+tracks/104/path = NodePath("AudioStreamPlayer")
+tracks/104/interp = 1
+tracks/104/loop_wrap = true
+tracks/104/keys = {
+"clips": [{
+"end_offset": 0.0,
+"start_offset": 0.0,
+"stream": ExtResource("3_xej5x")
+}],
+"times": PackedFloat32Array(0.033333335)
+}
+tracks/104/use_blend = true
 
 [sub_resource type="Animation" id="Animation_hrc82"]
 resource_name = "Death_A_Pose"
@@ -30345,6 +30380,21 @@ tracks/103/path = NodePath("Rig/Skeleton3D:handIK.r")
 tracks/103/interp = 1
 tracks/103/loop_wrap = true
 tracks/103/keys = PackedFloat32Array(0, 1, 1, 1, 1)
+tracks/104/type = "audio"
+tracks/104/imported = false
+tracks/104/enabled = true
+tracks/104/path = NodePath("AudioStreamPlayer")
+tracks/104/interp = 1
+tracks/104/loop_wrap = true
+tracks/104/keys = {
+"clips": [{
+"end_offset": 0.26,
+"start_offset": 0.29999998,
+"stream": ExtResource("5_ac5de")
+}],
+"times": PackedFloat32Array(0.06666667)
+}
+tracks/104/use_blend = true
 
 [sub_resource type="Animation" id="Animation_3qisc"]
 resource_name = "Idle_B"
@@ -31809,6 +31859,17 @@ tracks/103/path = NodePath("Rig/Skeleton3D:handIK.r")
 tracks/103/interp = 1
 tracks/103/loop_wrap = true
 tracks/103/keys = PackedFloat32Array(0, 1, 1, 1, 1)
+tracks/104/type = "audio"
+tracks/104/imported = false
+tracks/104/enabled = true
+tracks/104/path = NodePath("AudioStreamPlayer")
+tracks/104/interp = 1
+tracks/104/loop_wrap = true
+tracks/104/keys = {
+"clips": [],
+"times": PackedFloat32Array()
+}
+tracks/104/use_blend = true
 
 [sub_resource type="Animation" id="Animation_3ysog"]
 resource_name = "Interact"
@@ -39865,6 +39926,7 @@ tracks/103/keys = PackedFloat32Array(0, 1, 1, 1, 1)
 [sub_resource type="Animation" id="Animation_cnvg4"]
 resource_name = "Running_A"
 length = 0.8
+loop_mode = 1
 tracks/0/type = "position_3d"
 tracks/0/imported = true
 tracks/0/enabled = true
@@ -40593,6 +40655,25 @@ tracks/103/path = NodePath("Rig/Skeleton3D:handIK.r")
 tracks/103/interp = 1
 tracks/103/loop_wrap = true
 tracks/103/keys = PackedFloat32Array(0, 1, 1, 1, 1)
+tracks/104/type = "audio"
+tracks/104/imported = false
+tracks/104/enabled = true
+tracks/104/path = NodePath("AudioStreamPlayer")
+tracks/104/interp = 1
+tracks/104/loop_wrap = true
+tracks/104/keys = {
+"clips": [{
+"end_offset": 0.0,
+"start_offset": 0.0,
+"stream": ExtResource("5_2ush1")
+}, {
+"end_offset": 0.0,
+"start_offset": 0.0,
+"stream": ExtResource("5_2ush1")
+}],
+"times": PackedFloat32Array(0, 0.43333334)
+}
+tracks/104/use_blend = true
 
 [sub_resource type="Animation" id="Animation_m10sj"]
 resource_name = "Running_B"
@@ -66215,6 +66296,7 @@ tracks/103/keys = PackedFloat32Array(0, 1, 1, 1, 1)
 [sub_resource type="Animation" id="Animation_vf850"]
 resource_name = "Walking_A"
 length = 1.06667
+loop_mode = 1
 tracks/0/type = "position_3d"
 tracks/0/imported = true
 tracks/0/enabled = true
@@ -66943,6 +67025,25 @@ tracks/103/path = NodePath("Rig/Skeleton3D:handIK.r")
 tracks/103/interp = 1
 tracks/103/loop_wrap = true
 tracks/103/keys = PackedFloat32Array(0, 1, 1, 1, 1)
+tracks/104/type = "audio"
+tracks/104/imported = false
+tracks/104/enabled = true
+tracks/104/path = NodePath("AudioStreamPlayer")
+tracks/104/interp = 1
+tracks/104/loop_wrap = true
+tracks/104/keys = {
+"clips": [{
+"end_offset": 0.0,
+"start_offset": 0.0,
+"stream": ExtResource("6_b333y")
+}, {
+"end_offset": 0.0,
+"start_offset": 0.0,
+"stream": ExtResource("6_b333y")
+}],
+"times": PackedFloat32Array(0, 0.53333336)
+}
+tracks/104/use_blend = true
 
 [sub_resource type="Animation" id="Animation_5u8hu"]
 resource_name = "Walking_B"
@@ -69874,105 +69975,105 @@ tracks/103/keys = PackedFloat32Array(0, 1, 1, 1, 1)
 
 [sub_resource type="AnimationLibrary" id="AnimationLibrary_05ucg"]
 _data = {
-"1H_Melee_Attack_Chop": SubResource("Animation_bsnhp"),
-"1H_Melee_Attack_Jump_Chop": SubResource("Animation_mmo07"),
-"1H_Melee_Attack_Slice_Diagonal": SubResource("Animation_beo8w"),
-"1H_Melee_Attack_Slice_Horizontal": SubResource("Animation_5t0t3"),
-"1H_Melee_Attack_Stab": SubResource("Animation_aou3m"),
-"1H_Ranged_Aiming": SubResource("Animation_nxdvp"),
-"1H_Ranged_Reload": SubResource("Animation_esdca"),
-"1H_Ranged_Shoot": SubResource("Animation_wdmua"),
-"1H_Ranged_Shooting": SubResource("Animation_oqiya"),
-"2H_Melee_Attack_Chop": SubResource("Animation_g1fow"),
-"2H_Melee_Attack_Slice": SubResource("Animation_66opt"),
-"2H_Melee_Attack_Spin": SubResource("Animation_hv7lr"),
-"2H_Melee_Attack_Spinning": SubResource("Animation_6qpqy"),
-"2H_Melee_Attack_Stab": SubResource("Animation_ye585"),
-"2H_Melee_Idle": SubResource("Animation_biua8"),
-"2H_Ranged_Aiming": SubResource("Animation_trm48"),
-"2H_Ranged_Reload": SubResource("Animation_t4o8x"),
-"2H_Ranged_Shoot": SubResource("Animation_rhkvh"),
-"2H_Ranged_Shooting": SubResource("Animation_k2kj4"),
-"Block": SubResource("Animation_fa8tt"),
-"Block_Attack": SubResource("Animation_ilwyf"),
-"Block_Hit": SubResource("Animation_34435"),
-"Blocking": SubResource("Animation_ojj4a"),
-"Cheer": SubResource("Animation_ynp0h"),
-"Death_A": SubResource("Animation_8twdg"),
-"Death_A_Pose": SubResource("Animation_hrc82"),
-"Death_B": SubResource("Animation_qm52k"),
-"Death_B_Pose": SubResource("Animation_hce0r"),
-"Death_C_Pose": SubResource("Animation_jbi81"),
-"Death_C_Skeletons": SubResource("Animation_yjwtx"),
-"Death_C_Skeletons_Resurrect": SubResource("Animation_kd256"),
-"Dodge_Backward": SubResource("Animation_uh0g6"),
-"Dodge_Forward": SubResource("Animation_seyqx"),
-"Dodge_Left": SubResource("Animation_2ig7u"),
-"Dodge_Right": SubResource("Animation_6hbs6"),
-"Dualwield_Melee_Attack_Chop": SubResource("Animation_61j76"),
-"Dualwield_Melee_Attack_Slice": SubResource("Animation_gw2y6"),
-"Dualwield_Melee_Attack_Stab": SubResource("Animation_owq7a"),
-"Hit_A": SubResource("Animation_q60fh"),
-"Hit_B": SubResource("Animation_pv7dq"),
-"Idle": SubResource("Animation_2xac6"),
-"Idle_B": SubResource("Animation_3qisc"),
-"Idle_Combat": SubResource("Animation_n2o85"),
-"Interact": SubResource("Animation_3ysog"),
-"Jump_Full_Long": SubResource("Animation_5a0de"),
-"Jump_Full_Short": SubResource("Animation_k0y66"),
-"Jump_Idle": SubResource("Animation_udjs4"),
-"Jump_Land": SubResource("Animation_5bqo1"),
-"Jump_Start": SubResource("Animation_qhefw"),
-"Lie_Down": SubResource("Animation_r2l2g"),
-"Lie_Idle": SubResource("Animation_kl5pm"),
-"Lie_Pose": SubResource("Animation_pkwym"),
-"Lie_StandUp": SubResource("Animation_8xp6v"),
-"PickUp": SubResource("Animation_4id3r"),
-"Running_A": SubResource("Animation_cnvg4"),
-"Running_B": SubResource("Animation_m10sj"),
-"Running_C": SubResource("Animation_x0whu"),
-"Running_Strafe_Left": SubResource("Animation_auxor"),
-"Running_Strafe_Right": SubResource("Animation_lxh0h"),
-"Sit_Chair_Down": SubResource("Animation_7i3bi"),
-"Sit_Chair_Idle": SubResource("Animation_1mix7"),
-"Sit_Chair_Pose": SubResource("Animation_7cq68"),
-"Sit_Chair_StandUp": SubResource("Animation_7ohkj"),
-"Sit_Floor_Down": SubResource("Animation_nmqel"),
-"Sit_Floor_Idle": SubResource("Animation_61rlc"),
-"Sit_Floor_Pose": SubResource("Animation_r36aq"),
-"Sit_Floor_StandUp": SubResource("Animation_ou8ov"),
-"Skeleton_Inactive_Standing_Pose": SubResource("Animation_3qkub"),
-"Skeletons_Awaken_Floor": SubResource("Animation_qhdqp"),
-"Skeletons_Awaken_Floor_Long": SubResource("Animation_1hxhj"),
-"Skeletons_Awaken_Standing": SubResource("Animation_d1m31"),
-"Skeletons_Inactive_Floor_Pose": SubResource("Animation_t0asw"),
-"Spawn_Air": SubResource("Animation_uw2ko"),
-"Spawn_Ground": SubResource("Animation_eeinv"),
-"Spawn_Ground_Skeletons": SubResource("Animation_7r5hm"),
-"Spellcast_Long": SubResource("Animation_1urc8"),
-"Spellcast_Raise": SubResource("Animation_twyf5"),
-"Spellcast_Shoot": SubResource("Animation_xonrn"),
-"Spellcast_Summon": SubResource("Animation_yk1h0"),
-"Spellcasting": SubResource("Animation_joxn1"),
-"T-Pose": SubResource("Animation_e6vk7"),
-"Taunt": SubResource("Animation_rp75l"),
-"Taunt_Longer": SubResource("Animation_f436p"),
-"Throw": SubResource("Animation_a55yh"),
-"Unarmed_Idle": SubResource("Animation_ctit2"),
-"Unarmed_Melee_Attack_Kick": SubResource("Animation_l6jaf"),
-"Unarmed_Melee_Attack_Punch_A": SubResource("Animation_1ltsb"),
-"Unarmed_Melee_Attack_Punch_B": SubResource("Animation_g3ytr"),
-"Unarmed_Pose": SubResource("Animation_nfacf"),
-"Use_Item": SubResource("Animation_p60mh"),
-"Walking_A": SubResource("Animation_vf850"),
-"Walking_B": SubResource("Animation_5u8hu"),
-"Walking_Backwards": SubResource("Animation_fbaaf"),
-"Walking_C": SubResource("Animation_gwbi6"),
-"Walking_D_Skeletons": SubResource("Animation_2sdp0")
+&"1H_Melee_Attack_Chop": SubResource("Animation_bsnhp"),
+&"1H_Melee_Attack_Jump_Chop": SubResource("Animation_mmo07"),
+&"1H_Melee_Attack_Slice_Diagonal": SubResource("Animation_beo8w"),
+&"1H_Melee_Attack_Slice_Horizontal": SubResource("Animation_5t0t3"),
+&"1H_Melee_Attack_Stab": SubResource("Animation_aou3m"),
+&"1H_Ranged_Aiming": SubResource("Animation_nxdvp"),
+&"1H_Ranged_Reload": SubResource("Animation_esdca"),
+&"1H_Ranged_Shoot": SubResource("Animation_wdmua"),
+&"1H_Ranged_Shooting": SubResource("Animation_oqiya"),
+&"2H_Melee_Attack_Chop": SubResource("Animation_g1fow"),
+&"2H_Melee_Attack_Slice": SubResource("Animation_66opt"),
+&"2H_Melee_Attack_Spin": SubResource("Animation_hv7lr"),
+&"2H_Melee_Attack_Spinning": SubResource("Animation_6qpqy"),
+&"2H_Melee_Attack_Stab": SubResource("Animation_ye585"),
+&"2H_Melee_Idle": SubResource("Animation_biua8"),
+&"2H_Ranged_Aiming": SubResource("Animation_trm48"),
+&"2H_Ranged_Reload": SubResource("Animation_t4o8x"),
+&"2H_Ranged_Shoot": SubResource("Animation_rhkvh"),
+&"2H_Ranged_Shooting": SubResource("Animation_k2kj4"),
+&"Block": SubResource("Animation_fa8tt"),
+&"Block_Attack": SubResource("Animation_ilwyf"),
+&"Block_Hit": SubResource("Animation_34435"),
+&"Blocking": SubResource("Animation_ojj4a"),
+&"Cheer": SubResource("Animation_ynp0h"),
+&"Death_A": SubResource("Animation_8twdg"),
+&"Death_A_Pose": SubResource("Animation_hrc82"),
+&"Death_B": SubResource("Animation_qm52k"),
+&"Death_B_Pose": SubResource("Animation_hce0r"),
+&"Death_C_Pose": SubResource("Animation_jbi81"),
+&"Death_C_Skeletons": SubResource("Animation_yjwtx"),
+&"Death_C_Skeletons_Resurrect": SubResource("Animation_kd256"),
+&"Dodge_Backward": SubResource("Animation_uh0g6"),
+&"Dodge_Forward": SubResource("Animation_seyqx"),
+&"Dodge_Left": SubResource("Animation_2ig7u"),
+&"Dodge_Right": SubResource("Animation_6hbs6"),
+&"Dualwield_Melee_Attack_Chop": SubResource("Animation_61j76"),
+&"Dualwield_Melee_Attack_Slice": SubResource("Animation_gw2y6"),
+&"Dualwield_Melee_Attack_Stab": SubResource("Animation_owq7a"),
+&"Hit_A": SubResource("Animation_q60fh"),
+&"Hit_B": SubResource("Animation_pv7dq"),
+&"Idle": SubResource("Animation_2xac6"),
+&"Idle_B": SubResource("Animation_3qisc"),
+&"Idle_Combat": SubResource("Animation_n2o85"),
+&"Interact": SubResource("Animation_3ysog"),
+&"Jump_Full_Long": SubResource("Animation_5a0de"),
+&"Jump_Full_Short": SubResource("Animation_k0y66"),
+&"Jump_Idle": SubResource("Animation_udjs4"),
+&"Jump_Land": SubResource("Animation_5bqo1"),
+&"Jump_Start": SubResource("Animation_qhefw"),
+&"Lie_Down": SubResource("Animation_r2l2g"),
+&"Lie_Idle": SubResource("Animation_kl5pm"),
+&"Lie_Pose": SubResource("Animation_pkwym"),
+&"Lie_StandUp": SubResource("Animation_8xp6v"),
+&"PickUp": SubResource("Animation_4id3r"),
+&"Running_A": SubResource("Animation_cnvg4"),
+&"Running_B": SubResource("Animation_m10sj"),
+&"Running_C": SubResource("Animation_x0whu"),
+&"Running_Strafe_Left": SubResource("Animation_auxor"),
+&"Running_Strafe_Right": SubResource("Animation_lxh0h"),
+&"Sit_Chair_Down": SubResource("Animation_7i3bi"),
+&"Sit_Chair_Idle": SubResource("Animation_1mix7"),
+&"Sit_Chair_Pose": SubResource("Animation_7cq68"),
+&"Sit_Chair_StandUp": SubResource("Animation_7ohkj"),
+&"Sit_Floor_Down": SubResource("Animation_nmqel"),
+&"Sit_Floor_Idle": SubResource("Animation_61rlc"),
+&"Sit_Floor_Pose": SubResource("Animation_r36aq"),
+&"Sit_Floor_StandUp": SubResource("Animation_ou8ov"),
+&"Skeleton_Inactive_Standing_Pose": SubResource("Animation_3qkub"),
+&"Skeletons_Awaken_Floor": SubResource("Animation_qhdqp"),
+&"Skeletons_Awaken_Floor_Long": SubResource("Animation_1hxhj"),
+&"Skeletons_Awaken_Standing": SubResource("Animation_d1m31"),
+&"Skeletons_Inactive_Floor_Pose": SubResource("Animation_t0asw"),
+&"Spawn_Air": SubResource("Animation_uw2ko"),
+&"Spawn_Ground": SubResource("Animation_eeinv"),
+&"Spawn_Ground_Skeletons": SubResource("Animation_7r5hm"),
+&"Spellcast_Long": SubResource("Animation_1urc8"),
+&"Spellcast_Raise": SubResource("Animation_twyf5"),
+&"Spellcast_Shoot": SubResource("Animation_xonrn"),
+&"Spellcast_Summon": SubResource("Animation_yk1h0"),
+&"Spellcasting": SubResource("Animation_joxn1"),
+&"T-Pose": SubResource("Animation_e6vk7"),
+&"Taunt": SubResource("Animation_rp75l"),
+&"Taunt_Longer": SubResource("Animation_f436p"),
+&"Throw": SubResource("Animation_a55yh"),
+&"Unarmed_Idle": SubResource("Animation_ctit2"),
+&"Unarmed_Melee_Attack_Kick": SubResource("Animation_l6jaf"),
+&"Unarmed_Melee_Attack_Punch_A": SubResource("Animation_1ltsb"),
+&"Unarmed_Melee_Attack_Punch_B": SubResource("Animation_g3ytr"),
+&"Unarmed_Pose": SubResource("Animation_nfacf"),
+&"Use_Item": SubResource("Animation_p60mh"),
+&"Walking_A": SubResource("Animation_vf850"),
+&"Walking_B": SubResource("Animation_5u8hu"),
+&"Walking_Backwards": SubResource("Animation_fbaaf"),
+&"Walking_C": SubResource("Animation_gwbi6"),
+&"Walking_D_Skeletons": SubResource("Animation_2sdp0")
 }
 
 [node name="Body" type="Node3D"]
-script = ExtResource("1_0kbgx")
+script = ExtResource("1_b333y")
 
 [node name="Rig" type="Node3D" parent="."]
 
@@ -69981,106 +70082,106 @@ bones/0/name = "root"
 bones/0/parent = -1
 bones/0/rest = Transform3D(1, 0, 2.38419e-07, 0, 1, 0, -2.38419e-07, 0, 1, 0, 0, 0)
 bones/0/enabled = true
-bones/0/position = Vector3(0, 0.05, 0)
+bones/0/position = Vector3(0, 0, 0)
 bones/0/rotation = Quaternion(0, 1.19209e-07, 0, 1)
 bones/0/scale = Vector3(1, 1, 1)
 bones/1/name = "hips"
 bones/1/parent = 0
 bones/1/rest = Transform3D(1, 0, -2.38419e-07, 0, 1, 0, 2.38419e-07, 0, 1, 0, 0.405663, 0)
 bones/1/enabled = true
-bones/1/position = Vector3(0, 0.437159, 0)
-bones/1/rotation = Quaternion(0.0958458, -1.1866e-07, 1.14257e-08, 0.995396)
+bones/1/position = Vector3(7.16719e-09, 0.30522, -0.0300614)
+bones/1/rotation = Quaternion(2.2559497e-10, 0.17319298, 2.5649098e-09, 0.9848879)
 bones/1/scale = Vector3(1, 1, 1)
 bones/2/name = "spine"
 bones/2/parent = 1
 bones/2/rest = Transform3D(1, 0, 1.42109e-14, 0, 1, 0, -1.42109e-14, 0, 1, 0, 0.191978, 0)
 bones/2/enabled = true
 bones/2/position = Vector3(0, 0.191978, 0)
-bones/2/rotation = Quaternion(0.112235, 0.130124, -0.010241, 0.985072)
+bones/2/rotation = Quaternion(0.11676603, -0.12959003, 0.025773205, 0.98433125)
 bones/2/scale = Vector3(1, 1, 1)
 bones/3/name = "chest"
 bones/3/parent = 2
 bones/3/rest = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.374988, 0)
 bones/3/enabled = true
 bones/3/position = Vector3(0, 0.374988, 0)
-bones/3/rotation = Quaternion(0.0421331, 0.00215415, 0.0110821, 0.999048)
+bones/3/rotation = Quaternion(0.28803903, 4.8643503e-09, 0.024932005, 0.9572941)
 bones/3/scale = Vector3(1, 1, 1)
 bones/4/name = "upperarm.l"
 bones/4/parent = 3
 bones/4/rest = Transform3D(0.0572842, 0.998357, -3.57628e-07, -3.57628e-07, 4.76837e-07, 1, 0.998357, -0.0572841, 4.76837e-07, 0.212007, 0.134132, 8.40246e-08)
 bones/4/enabled = true
-bones/4/position = Vector3(0.212007, 0.124592, -0.0490813)
-bones/4/rotation = Quaternion(-0.732164, -0.21321, -0.576029, 0.294394)
+bones/4/position = Vector3(0.212007, 0.134132, 8.48784e-08)
+bones/4/rotation = Quaternion(-0.7571309, -0.18806992, -0.5219879, 0.34483495)
 bones/4/scale = Vector3(1, 0.999999, 1)
 bones/5/name = "lowerarm.l"
 bones/5/parent = 4
 bones/5/rest = Transform3D(0.993887, 0.110402, -1.19007e-07, -0.110402, 0.993887, 3.28831e-09, 1.18643e-07, 9.87045e-09, 1, -3.21966e-09, 0.241897, -1.19406e-07)
 bones/5/enabled = true
 bones/5/position = Vector3(-3.21966e-09, 0.241897, -1.19406e-07)
-bones/5/rotation = Quaternion(4.28974e-08, -3.65698e-08, -0.58286, 0.812573)
-bones/5/scale = Vector3(1, 1, 1)
+bones/5/rotation = Quaternion(3.51876e-08, -3.0883403e-08, -0.596921, 0.8023001)
+bones/5/scale = Vector3(1, 0.999999, 1)
 bones/6/name = "wrist.l"
 bones/6/parent = 5
 bones/6/rest = Transform3D(0.998579, -0.0532972, -6.01854e-10, 0.0532972, 0.998579, 1.78776e-10, 5.9147e-10, -2.10599e-10, 1, 8.71929e-09, 0.260044, -1.50195e-10)
 bones/6/enabled = true
 bones/6/position = Vector3(8.71929e-09, 0.260044, -1.50195e-10)
-bones/6/rotation = Quaternion(7.35055e-09, -9.98223e-11, 0.0266581, 0.999645)
+bones/6/rotation = Quaternion(-1.5166993e-08, 5.8212586e-09, 0.026658092, 0.9996447)
 bones/6/scale = Vector3(1, 1, 1)
 bones/7/name = "hand.l"
 bones/7/parent = 6
 bones/7/rest = Transform3D(1, 1.09104e-05, 2.66204e-07, -1.09104e-05, 1, -2.40181e-09, -2.66204e-07, 2.39891e-09, 1, 9.08162e-13, 0.0738258, 2.22045e-16)
 bones/7/enabled = true
 bones/7/position = Vector3(9.08162e-13, 0.0738258, 2.22045e-16)
-bones/7/rotation = Quaternion(-0.134386, -0.307136, -0.198432, 0.920995)
+bones/7/rotation = Quaternion(-0.12350901, -0.60886705, 0.0056504305, 0.7835781)
 bones/7/scale = Vector3(1, 1, 1)
 bones/8/name = "handslot.l"
 bones/8/parent = 7
 bones/8/rest = Transform3D(-1.19209e-07, 1, -2.22045e-16, -1, -1.19209e-07, -4.55307e-09, -4.55307e-09, -2.22045e-16, 1, 8.34815e-10, 0.0961251, -0.0575001)
 bones/8/enabled = true
-bones/8/position = Vector3(-1.18374e-07, 0.0961251, -0.0575)
-bones/8/rotation = Quaternion(-0.0545054, 0.0545054, -0.539162, 0.838667)
+bones/8/position = Vector3(8.34847e-10, 0.0961252, -0.0575)
+bones/8/rotation = Quaternion(-0.025259206, -0.00061354286, -0.5007621, 0.8652162)
 bones/8/scale = Vector3(1, 1, 1)
 bones/9/name = "upperarm.r"
 bones/9/parent = 3
 bones/9/rest = Transform3D(0.0572841, -0.998357, 4.47035e-07, 5.06639e-07, 4.17232e-07, 1, -0.998357, -0.0572842, 4.76837e-07, -0.212007, 0.134132, 8.40246e-08)
 bones/9/enabled = true
-bones/9/position = Vector3(-0.186377, 0.11176, -0.0421581)
-bones/9/rotation = Quaternion(-0.865306, 0.0859012, 0.317605, 0.378145)
-bones/9/scale = Vector3(1, 0.999999, 1)
+bones/9/position = Vector3(-0.212007, 0.134132, 2.36642e-08)
+bones/9/rotation = Quaternion(-0.80520105, 0.11570403, 0.43002993, 0.39158404)
+bones/9/scale = Vector3(0.999999, 0.999999, 1)
 bones/10/name = "lowerarm.r"
 bones/10/parent = 9
 bones/10/rest = Transform3D(0.993887, -0.110402, 1.19007e-07, 0.110402, 0.993887, 3.28831e-09, -1.18643e-07, 9.87045e-09, 1, -7.12186e-11, 0.241897, -1.19406e-07)
 bones/10/enabled = true
 bones/10/position = Vector3(-7.12186e-11, 0.241897, -1.19406e-07)
-bones/10/rotation = Quaternion(3.23054e-09, 4.50596e-08, 0.490639, 0.871363)
+bones/10/rotation = Quaternion(2.5796276e-09, 5.149138e-08, 0.48405477, 0.87503767)
 bones/10/scale = Vector3(1, 1, 1)
 bones/11/name = "wrist.r"
 bones/11/parent = 10
 bones/11/rest = Transform3D(0.998579, 0.0532972, 6.01854e-10, -0.0532972, 0.998579, 1.78776e-10, -5.9147e-10, -2.10599e-10, 1, -8.71838e-09, 0.260044, -1.50195e-10)
 bones/11/enabled = true
 bones/11/position = Vector3(-8.71838e-09, 0.260044, -1.50195e-10)
-bones/11/rotation = Quaternion(-7.52048e-09, 1.42805e-09, -0.0266581, 0.999645)
+bones/11/rotation = Quaternion(-2.9591188e-08, 1.2264796e-08, -0.026658092, 0.9996447)
 bones/11/scale = Vector3(1, 1, 1)
 bones/12/name = "hand.r"
 bones/12/parent = 11
 bones/12/rest = Transform3D(1, -1.09104e-05, -1.78637e-07, 1.09104e-05, 1, -2.40084e-09, 1.78637e-07, 2.39889e-09, 1, 1.33227e-15, 0.0738258, 2.22045e-16)
 bones/12/enabled = true
 bones/12/position = Vector3(1.33227e-15, 0.0738258, 2.22045e-16)
-bones/12/rotation = Quaternion(-0.242865, 0.322953, 0.327572, 0.854058)
+bones/12/rotation = Quaternion(-0.3417499, 0.4110789, -0.08770548, 0.8405528)
 bones/12/scale = Vector3(1, 1, 1)
 bones/13/name = "handslot.r"
 bones/13/parent = 12
 bones/13/rest = Transform3D(-1.19209e-07, -1, 2.22045e-16, 1, -1.19209e-07, -4.55301e-09, 4.55301e-09, -2.22045e-16, 1, -8.34815e-10, 0.0961251, -0.0575001)
 bones/13/enabled = true
-bones/13/position = Vector3(5.87698e-08, 0.0961251, -0.0575)
-bones/13/rotation = Quaternion(-0.0545054, -0.0545054, 0.539162, 0.838667)
+bones/13/position = Vector3(-8.34829e-10, 0.0961251, -0.0575)
+bones/13/rotation = Quaternion(-3.16471e-09, -1.6920897e-08, 0.70710677, 0.70710677)
 bones/13/scale = Vector3(1, 1, 1)
 bones/14/name = "head"
 bones/14/parent = 3
 bones/14/rest = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.268797, 0)
 bones/14/enabled = true
 bones/14/position = Vector3(0, 0.268797, 0)
-bones/14/rotation = Quaternion(-0.129495, -0.125238, 0.00765988, 0.98361)
+bones/14/rotation = Quaternion(-0.27768102, -0.045818303, -0.0033869704, 0.9595741)
 bones/14/scale = Vector3(1, 1, 1)
 bones/15/name = "Skeleton_Mage_Hat"
 bones/15/parent = 14
@@ -70093,187 +70194,187 @@ bones/16/name = "upperleg.l"
 bones/16/parent = 1
 bones/16/rest = Transform3D(1, -1.42215e-07, -2.65602e-08, -1.43052e-07, -0.999396, -0.0347412, -2.16035e-08, 0.0347411, -0.999398, 0.170945, 0.113587, 1.39233e-08)
 bones/16/enabled = true
-bones/16/position = Vector3(0.170945, 0.113587, 0.1)
-bones/16/rotation = Quaternion(0.919082, -1.63974e-08, 1.25448e-08, 0.394066)
-bones/16/scale = Vector3(1, 0.999999, 1)
+bones/16/position = Vector3(0.170945, 0.113587, 1.12356e-08)
+bones/16/rotation = Quaternion(0.92461103, 0.13615198, 0.21878001, 0.280522)
+bones/16/scale = Vector3(1, 1, 1)
 bones/17/name = "lowerleg.l"
 bones/17/parent = 16
 bones/17/rest = Transform3D(1, 1.6129e-07, 1.20856e-07, -1.3212e-07, 0.977433, -0.211248, -1.52201e-07, 0.211248, 0.977433, 3.57982e-09, 0.227077, -6.13986e-09)
 bones/17/enabled = true
 bones/17/position = Vector3(3.57982e-09, 0.227077, -6.13986e-09)
-bones/17/rotation = Quaternion(0.00196908, 6.90433e-08, -1.36751e-09, 0.999998)
-bones/17/scale = Vector3(1, 1, 1)
+bones/17/rotation = Quaternion(0.6348183, 4.351242e-08, -4.3272516e-07, 0.77266145)
+bones/17/scale = Vector3(1, 0.999999, 1)
 bones/18/name = "foot.l"
 bones/18/parent = 17
 bones/18/rest = Transform3D(1, 4.64335e-08, 6.01239e-08, -7.59277e-08, 0.585515, 0.810661, 2.4383e-09, -0.810662, 0.585514, 1.83222e-10, 0.149437, 9.66537e-10)
 bones/18/enabled = true
 bones/18/position = Vector3(1.83222e-10, 0.149437, 9.66537e-10)
-bones/18/rotation = Quaternion(-0.496496, 5.71682e-09, -1.18343e-07, 0.868039)
-bones/18/scale = Vector3(1, 1, 0.999999)
+bones/18/rotation = Quaternion(-0.60671616, -0.36953813, 0.19300307, 0.67682123)
+bones/18/scale = Vector3(1, 1, 1)
 bones/19/name = "toes.l"
 bones/19/parent = 18
 bones/19/rest = Transform3D(-1, 1.3329e-07, 6.94339e-08, 4.25341e-08, 0.694104, -0.719875, -1.44146e-07, -0.71987, -0.694109, -1.51142e-08, 0.16565, 5.17173e-09)
 bones/19/enabled = true
 bones/19/position = Vector3(-1.51142e-08, 0.16565, 5.17173e-09)
-bones/19/rotation = Quaternion(1.02804e-08, 0.918349, -0.395772, 7.64387e-08)
-bones/19/scale = Vector3(1, 0.999997, 1)
+bones/19/rotation = Quaternion(-0.00023576814, 0.9200985, -0.39168724, 5.0715636e-05)
+bones/19/scale = Vector3(1, 0.999999, 1)
 bones/20/name = "upperleg.r"
 bones/20/parent = 1
 bones/20/rest = Transform3D(1, 1.49611e-07, -6.08626e-08, 1.47406e-07, -0.999396, -0.0347412, -6.60234e-08, 0.0347411, -0.999398, -0.170945, 0.113587, 1.39233e-08)
 bones/20/enabled = true
-bones/20/position = Vector3(-0.170945, 0.113587, -0.1)
-bones/20/rotation = Quaternion(0.999888, 2.84918e-07, 2.34634e-08, 0.014978)
+bones/20/position = Vector3(-0.177605, 0.113587, 0.0769432)
+bones/20/rotation = Quaternion(0.9198509, -0.23075598, 0.28586495, 0.137504)
 bones/20/scale = Vector3(1, 1, 1)
 bones/21/name = "lowerleg.r"
 bones/21/parent = 20
 bones/21/rest = Transform3D(1, -1.6129e-07, -1.20856e-07, 1.3212e-07, 0.977433, -0.211248, 1.52201e-07, 0.211248, 0.977433, -3.57982e-09, 0.227077, -6.13986e-09)
 bones/21/enabled = true
 bones/21/position = Vector3(-3.57982e-09, 0.227077, -6.13986e-09)
-bones/21/rotation = Quaternion(0.624532, -5.39229e-08, 4.33717e-07, 0.781)
+bones/21/rotation = Quaternion(0.6413513, -6.080092e-08, 4.5536626e-07, 0.76724744)
 bones/21/scale = Vector3(1, 0.999999, 1)
 bones/22/name = "foot.r"
 bones/22/parent = 21
 bones/22/rest = Transform3D(1, -1.55132e-07, 2.93521e-07, -1.47115e-07, 0.585515, 0.810661, -2.97621e-07, -0.810662, 0.585514, -1.83221e-10, 0.149437, 9.66542e-10)
 bones/22/enabled = true
 bones/22/position = Vector3(-1.83221e-10, 0.149437, 9.66542e-10)
-bones/22/rotation = Quaternion(-0.151757, 1.70183e-07, -2.38519e-07, 0.988418)
-bones/22/scale = Vector3(1, 0.999999, 1)
+bones/22/rotation = Quaternion(-0.72945803, 0.11236501, -0.186345, 0.648491)
+bones/22/scale = Vector3(1, 1, 0.999999)
 bones/23/name = "toes.r"
 bones/23/parent = 22
 bones/23/rest = Transform3D(-1, 8.95136e-08, 1.0214e-07, -1.1395e-08, 0.694104, -0.719875, -1.35334e-07, -0.71987, -0.694109, 2.13058e-10, 0.16565, 5.17174e-09)
 bones/23/enabled = true
 bones/23/position = Vector3(2.13058e-10, 0.16565, 5.17174e-09)
-bones/23/rotation = Quaternion(4.7883e-08, 0.920559, -0.390604, 5.80311e-08)
+bones/23/rotation = Quaternion(0.00029589908, 0.92012024, -0.39163613, -6.258852e-05)
 bones/23/scale = Vector3(1, 0.999999, 1)
 bones/24/name = "kneeIK.l"
 bones/24/parent = 0
 bones/24/rest = Transform3D(1, -2.59151e-07, -3.89414e-07, -3.89414e-07, 0, -1, 2.59151e-07, 1, 0, 0.170945, 0.29231, 0.575812)
 bones/24/enabled = true
-bones/24/position = Vector3(0.170945, 0.29231, 0.575812)
-bones/24/rotation = Quaternion(0.707107, -2.29302e-07, -4.60552e-08, 0.707107)
+bones/24/position = Vector3(0.202725, 0.29231, 0.575812)
+bones/24/rotation = Quaternion(0.7071068, -2.2930195e-07, -4.605519e-08, 0.7071068)
 bones/24/scale = Vector3(1, 1, 1)
 bones/25/name = "control-toe-roll.l"
 bones/25/parent = 0
 bones/25/rest = Transform3D(1, 1.99485e-07, -3.55271e-14, 3.55271e-14, 0, 1, 1.99485e-07, -1, 0, 0.170945, 0.0259903, 0.245789)
 bones/25/enabled = true
-bones/25/position = Vector3(0.170945, 0.350856, 0.598769)
-bones/25/rotation = Quaternion(-0.94525, -2.97621e-08, -9.707e-08, 0.326347)
+bones/25/position = Vector3(0.202182, 0.0259903, 0.205181)
+bones/25/rotation = Quaternion(-0.7071068, -7.052849e-08, -7.0528486e-08, 0.7071068)
 bones/25/scale = Vector3(1, 1, 1)
 bones/26/name = "control-heel-roll.l"
 bones/26/parent = 25
 bones/26/rest = Transform3D(-1, 4.66e-34, 1.42109e-14, -4.69932e-34, -1, -2.76642e-22, 1.42109e-14, -2.76642e-22, 1, 1.94581e-08, 0.362833, -2.42861e-15)
 bones/26/enabled = true
 bones/26/position = Vector3(1.94581e-08, 0.362833, -2.42861e-15)
-bones/26/rotation = Quaternion(7.54953e-15, -1.38321e-22, 1, 4.44089e-16)
+bones/26/rotation = Quaternion(9.040259e-09, 3.8361394e-09, 0.92555386, -0.37861595)
 bones/26/scale = Vector3(1, 1, 1)
 bones/27/name = "control-foot-roll.l"
 bones/27/parent = 26
 bones/27/rest = Transform3D(-1, -2.70243e-08, -2.14593e-07, -1.35722e-07, -0.694106, 0.719873, -1.68404e-07, 0.719873, 0.694106, -1.11482e-08, 0.213436, -2.50942e-15)
 bones/27/enabled = true
-bones/27/position = Vector3(3.75294e-09, 0.213436, 0)
-bones/27/rotation = Quaternion(-1.04035e-07, 0.391084, 0.920355, -2.95261e-08)
+bones/27/position = Vector3(3.35553e-08, 0.213436, -1.07269e-08)
+bones/27/rotation = Quaternion(-8.6102105e-08, 0.39108405, 0.9203551, -3.11101e-08)
 bones/27/scale = Vector3(1, 1, 1)
 bones/28/name = "heelIK.l"
 bones/28/parent = 27
 bones/28/rest = Transform3D(1, 1.74656e-07, -7.54001e-08, -6.69512e-08, 0.694106, 0.719873, 1.78066e-07, -0.719873, 0.694106, 8.58988e-09, 0.16565, -5.09137e-09)
 bones/28/enabled = true
-bones/28/position = Vector3(-6.31128e-09, 0.16565, -5.09137e-09)
-bones/28/rotation = Quaternion(-0.391084, -6.885e-08, -6.56288e-08, 0.920355)
+bones/28/position = Vector3(-2.12124e-08, 0.16565, -5.09137e-09)
+bones/28/rotation = Quaternion(-0.39108405, -6.885001e-08, -6.56288e-08, 0.9203551)
 bones/28/scale = Vector3(1, 1, 1)
 bones/29/name = "IK-foot.l"
 bones/29/parent = 27
 bones/29/rest = Transform3D(1, -6.21725e-15, 3.89414e-07, -6.21725e-15, -1, 1.72934e-22, 3.89414e-07, -2.59402e-21, -1, 8.58988e-09, 0.16565, -5.09137e-09)
 bones/29/enabled = true
 bones/29/position = Vector3(8.58988e-09, 0.16565, -5.09137e-09)
-bones/29/rotation = Quaternion(1, -1.33227e-15, 1.94707e-07, -2.52435e-29)
+bones/29/rotation = Quaternion(1, 1.09316005e-08, 1.9088e-07, -1.49012e-08)
 bones/29/scale = Vector3(1, 1, 1)
 bones/30/name = "IK-toe.l"
 bones/30/parent = 26
 bones/30/rest = Transform3D(1, 3.89339e-08, -1.3482e-16, -3.89339e-08, 1, -2.71393e-22, 1.3482e-16, 2.76642e-22, 1, -4.55695e-09, -7.95029e-10, -1.86265e-09)
 bones/30/enabled = true
 bones/30/position = Vector3(-4.55695e-09, -7.95029e-10, -1.86265e-09)
-bones/30/rotation = Quaternion(-1.49012e-08, -6.65508e-16, -1.94669e-08, 1)
+bones/30/rotation = Quaternion(1.3877899e-17, 3.76679e-16, -1.94669e-08, 1)
 bones/30/scale = Vector3(1, 1, 1)
 bones/31/name = "kneeIK.r"
 bones/31/parent = 0
 bones/31/rest = Transform3D(1, -2.59151e-07, 1.50996e-07, 1.50996e-07, 0, -1, 2.59151e-07, 1, 0, -0.170945, 0.29231, 0.575812)
 bones/31/enabled = true
-bones/31/position = Vector3(-0.170945, 0.29231, 0.575812)
-bones/31/rotation = Quaternion(0.707107, -3.82385e-08, 1.45009e-07, 0.707107)
+bones/31/position = Vector3(-0.352552, 0.29231, 0.575812)
+bones/31/rotation = Quaternion(0.7071068, -3.823849e-08, 1.4500897e-07, 0.7071068)
 bones/31/scale = Vector3(1, 1, 1)
 bones/32/name = "control-toe-roll.r"
 bones/32/parent = 0
 bones/32/rest = Transform3D(1, 1.99485e-07, 0, 0, 0, 1, 1.99485e-07, -1, 0, -0.170945, 0.0259903, 0.245789)
 bones/32/enabled = true
-bones/32/position = Vector3(-0.170945, 0.138444, -0.475788)
-bones/32/rotation = Quaternion(0.200462, -1.03035e-07, 2.53118e-08, 0.979702)
+bones/32/position = Vector3(-0.170945, 0.0259903, 0.245789)
+bones/32/rotation = Quaternion(-0.7071068, -7.0528486e-08, -7.0528486e-08, 0.7071068)
 bones/32/scale = Vector3(1, 1, 1)
 bones/33/name = "control-heel-roll.r"
 bones/33/parent = 32
 bones/33/rest = Transform3D(-1, 4.66e-34, 1.42109e-14, -4.69932e-34, -1, -2.76642e-22, 1.42109e-14, -2.76642e-22, 1, 1.94581e-08, 0.362833, 2.42861e-15)
 bones/33/enabled = true
-bones/33/position = Vector3(1.94581e-08, 0.362833, 5.96046e-08)
-bones/33/rotation = Quaternion(7.10544e-15, -1.38321e-22, 1, -2.22045e-16)
+bones/33/position = Vector3(1.94581e-08, 0.285602, 2.42861e-15)
+bones/33/rotation = Quaternion(-5.59772e-09, 1.77136e-09, 0.955771, 0.294112)
 bones/33/scale = Vector3(1, 1, 1)
 bones/34/name = "control-foot-roll.r"
 bones/34/parent = 33
 bones/34/rest = Transform3D(-1, -2.70242e-08, -2.14593e-07, -1.35722e-07, -0.694106, 0.719873, -1.68404e-07, 0.719873, 0.694106, 3.75294e-09, 0.213436, 0)
 bones/34/enabled = true
-bones/34/position = Vector3(3.75294e-09, 0.213436, 2.14539e-08)
-bones/34/rotation = Quaternion(-1.04035e-07, 0.391084, 0.920355, -2.95261e-08)
+bones/34/position = Vector3(3.75294e-09, 0.213436, -1.0343e-08)
+bones/34/rotation = Quaternion(-1.0185202e-07, 0.39108405, 0.9203551, -2.4834701e-08)
 bones/34/scale = Vector3(1, 1, 1)
 bones/35/name = "heelIK.r"
 bones/35/parent = 34
 bones/35/rest = Transform3D(1, 1.74656e-07, -7.54001e-08, -6.69511e-08, 0.694106, 0.719873, 1.78066e-07, -0.719873, 0.694106, -6.31128e-09, 0.16565, 1.36608e-09)
 bones/35/enabled = true
-bones/35/position = Vector3(-6.31128e-09, 0.16565, 2.282e-08)
-bones/35/rotation = Quaternion(-0.391084, -6.885e-08, -6.56288e-08, 0.920355)
+bones/35/position = Vector3(-2.12124e-08, 0.16565, -9.36086e-09)
+bones/35/rotation = Quaternion(-0.39108405, -6.885001e-08, -6.5628804e-08, 0.9203551)
 bones/35/scale = Vector3(1, 1, 1)
 bones/36/name = "IK-foot.r"
 bones/36/parent = 34
 bones/36/rest = Transform3D(1, 8.88173e-16, 3.89414e-07, 8.88173e-16, -1, -1.21054e-21, 3.89414e-07, 1.55641e-21, -1, -2.12124e-08, 0.16565, 1.36608e-09)
 bones/36/enabled = true
 bones/36/position = Vector3(-2.12124e-08, 0.16565, 1.36608e-09)
-bones/36/rotation = Quaternion(1, 4.44087e-16, 1.94707e-07, -3.05102e-30)
+bones/36/rotation = Quaternion(1, 6.44699e-09, 1.86289e-07, 1.25528e-15)
 bones/36/scale = Vector3(1, 1, 1)
 bones/37/name = "IK-toe.r"
 bones/37/parent = 33
 bones/37/rest = Transform3D(1, 3.89338e-08, -1.3482e-16, -3.89338e-08, 1, -2.71392e-22, 1.3482e-16, 2.76642e-22, 1, -4.55695e-09, 7.95036e-10, -1.86265e-09)
 bones/37/enabled = true
 bones/37/position = Vector3(-4.55695e-09, 7.95036e-10, -1.86265e-09)
-bones/37/rotation = Quaternion(1.45654e-22, 3.76679e-16, -1.94669e-08, 1)
+bones/37/rotation = Quaternion(-1.76942e-16, -6.74099e-17, -1.94669e-08, 1)
 bones/37/scale = Vector3(1, 1, 1)
 bones/38/name = "elbowIK.l"
 bones/38/parent = 0
 bones/38/rest = Transform3D(1, 2.05896e-07, -3.55271e-14, 3.55271e-14, 0, 1, 2.05896e-07, -1, 0, 0.453507, 1.10676, -0.588859)
 bones/38/enabled = true
-bones/38/position = Vector3(0.453508, 0.906761, -0.688859)
-bones/38/rotation = Quaternion(-0.707107, -7.27951e-08, -7.27951e-08, 0.707107)
+bones/38/position = Vector3(0.453507, 1.10676, -0.588859)
+bones/38/rotation = Quaternion(-0.7071068, -7.2795096e-08, -7.279509e-08, 0.7071068)
 bones/38/scale = Vector3(1, 1, 1)
 bones/39/name = "handIK.l"
 bones/39/parent = 0
 bones/39/rest = Transform3D(-2.38419e-07, 1, 0, 0, 0, 1, 1, 2.38419e-07, 0, 0.713181, 1.10676, 2.54914e-07)
 bones/39/enabled = true
-bones/39/position = Vector3(0.513182, 0.839757, 0.11844)
-bones/39/rotation = Quaternion(0.669631, 0.442474, 0.551559, 0.227145)
+bones/39/position = Vector3(0.520841, 0.731451, 0.0379931)
+bones/39/rotation = Quaternion(0.89292866, 0.2687999, 0.3555758, 0.063173465)
 bones/39/scale = Vector3(1, 1, 1)
 bones/40/name = "elbowIK.r"
 bones/40/parent = 0
 bones/40/rest = Transform3D(1, 2.05896e-07, -3.55271e-14, 3.55271e-14, 0, 1, 2.05896e-07, -1, 0, -0.453507, 1.10676, -0.58886)
 bones/40/enabled = true
-bones/40/position = Vector3(-0.453507, 0.906761, -0.68886)
-bones/40/rotation = Quaternion(-0.707107, -7.27951e-08, -7.27951e-08, 0.707107)
+bones/40/position = Vector3(-0.453507, 1.10676, -0.58886)
+bones/40/rotation = Quaternion(-0.7071068, -7.2795096e-08, -7.279509e-08, 0.7071068)
 bones/40/scale = Vector3(1, 1, 1)
 bones/41/name = "handIK.r"
 bones/41/parent = 0
 bones/41/rest = Transform3D(1.19209e-07, -1, -1.19209e-07, 0, -1.19209e-07, 1, -1, -1.19209e-07, 0, -0.713182, 1.10676, -8.51573e-08)
 bones/41/enabled = true
-bones/41/position = Vector3(-0.513182, 0.839757, 0.11844)
-bones/41/rotation = Quaternion(0.669631, -0.442474, -0.551558, 0.227145)
+bones/41/position = Vector3(-0.544245, 0.745249, -0.0411036)
+bones/41/rotation = Quaternion(0.8932758, -0.026557963, -0.43408197, -0.11369203)
 bones/41/scale = Vector3(1, 1, 1)
 
 [node name="Skeleton_Mage_Hat" type="BoneAttachment3D" parent="Rig/Skeleton3D"]
-transform = Transform3D(0.999948, -0.000710919, 0.0101675, 0.00314955, 0.970295, -0.241906, -0.0096935, 0.241925, 0.970247, 0.0316937, 1.78092, 0.446714)
+transform = Transform3D(0.99981403, -0.014102247, -0.013156995, 0.010183983, 0.965339, -0.26080075, 0.016378827, 0.2606182, 0.96530306, -0.0073670745, 1.5674604, 0.39809728)
 visible = false
 bone_name = "Skeleton_Mage_Hat"
 bone_idx = 15
@@ -70316,6 +70417,9 @@ skin = SubResource("Skin_7845v")
 
 [node name="AnimationPlayer" type="AnimationPlayer" parent="."]
 libraries = {
-"": SubResource("AnimationLibrary_05ucg")
+&"": SubResource("AnimationLibrary_05ucg")
 }
 autoplay = "Idle"
+
+[node name="AudioStreamPlayer" type="AudioStreamPlayer" parent="."]
+bus = &"SFX"

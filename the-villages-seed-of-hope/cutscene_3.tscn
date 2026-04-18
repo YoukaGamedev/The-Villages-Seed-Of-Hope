@@ -1,7 +1,7 @@
 [gd_scene load_steps=8 format=3 uid="uid://dxs0dl2ntd5rc"]
 
-[ext_resource type="Script" path="res://cutscene_3.gd" id="1_vqwaj"]
-[ext_resource type="Texture2D" uid="uid://doagffd0rrsxy" path="res://IMG-20240907-WA0016.jpg" id="2_kibxd"]
+[ext_resource type="Script" uid="uid://cq51k2p2y67o" path="res://cutscene_3.gd" id="1_vqwaj"]
+[ext_resource type="Texture2D" uid="uid://doagffd0rrsxy" path="res://cutscenes/begin/IMG-20240907-WA0016.jpg" id="2_kibxd"]
 [ext_resource type="AudioStream" uid="uid://0yk0nkwhjse6" path="res://SoundEffect/zenaG1.mp3" id="3_wilce"]
 [ext_resource type="AudioStream" uid="uid://c8gyua0lohwqd" path="res://SoundEffect/Suasana goa/mystic-forest-ambient-23812.mp3" id="4_s60tk"]
 

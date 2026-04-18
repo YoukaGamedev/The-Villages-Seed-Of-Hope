@@ -1,7 +1,7 @@
 [gd_scene load_steps=3 format=3 uid="uid://cl74nolccobht"]
 
-[ext_resource type="Script" path="res://slot.gd" id="1_4be3a"]
-[ext_resource type="Script" path="res://stats.gd" id="2_eehex"]
+[ext_resource type="Script" uid="uid://dyvffn7n8k2nv" path="res://slot.gd" id="1_4be3a"]
+[ext_resource type="Script" uid="uid://c04l72r744cq3" path="res://stats.gd" id="2_eehex"]
 
 [node name="slot" type="PanelContainer"]
 anchors_preset = 4

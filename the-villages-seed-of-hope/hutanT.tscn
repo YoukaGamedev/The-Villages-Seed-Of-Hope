@@ -1,9 +1,9 @@
 [gd_scene load_steps=3 format=3 uid="uid://bbhdjm60nhoel"]
 
-[ext_resource type="Script" path="res://hutanT.gd" id="1_6p4g5"]
+[ext_resource type="Script" uid="uid://cc0i4bbbu7yu7" path="res://hutanT.gd" id="1_6p4g5"]
 
 [sub_resource type="BoxShape3D" id="BoxShape3D_6qvv6"]
-size = Vector3(0.678894, 4, 7)
+size = Vector3(6.695715, 10.710205, 20.994019)
 
 [node name="Portal" type="Area3D"]
 script = ExtResource("1_6p4g5")

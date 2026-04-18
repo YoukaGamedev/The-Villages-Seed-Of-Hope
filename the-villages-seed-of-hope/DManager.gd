@@ -1,14 +1,15 @@
 extends Node2D
 
 @export var n_button : PackedScene
-
+@onready var player = get_tree().current_scene.find_child("MC")
+@onready var hud = get_tree().current_scene.find_child("HUD")
 
 var dialogue : Dialogue:
 	set(value):
 		dialogue = value
 		
 		%Name.text = value.name
-		%Dialogue.text = value.dialogue
+		%Dialogue.play_text(value.dialogue)
 		
 		reset_options()
 		add_buttons(value.options)
@@ -32,8 +33,10 @@ func add_buttons(options):
 
 func hide_dialogue():
 	%UI.hide()
+	player.unstand()
 	Input.mouse_mode = Input.MOUSE_MODE_CAPTURED
 
 func show_dialogue():
 	%UI.show()
+	player.stand()
 	Input.mouse_mode = Input.MOUSE_MODE_VISIBLE

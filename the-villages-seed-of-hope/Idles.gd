@@ -15,4 +15,5 @@ func transition():
 
 
 func _on_player_d_body_entered(body):
-	mc_entered = true
+	if body.name == "MC":
+		mc_entered = true
